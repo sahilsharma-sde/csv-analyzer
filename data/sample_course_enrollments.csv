@@ -1,0 +1,727 @@
+Enrollment ID,Enrollment Date,Course,City,Mode,Lead Source,Student Age,Course Fee,Discount %,Fee Paid,Batch Size,Rating
+E1000,18-02-2025,Python Programming,Online,Online,Instagram,29.0,29900.0,17.2,24757.0,14.0,3.4
+E1001,05-02-2025,Data Analytics,Delhi,Classroom,Walk-in,23.0,39600.0,9.2,35957.0,12.0,4.5
+E1002,01-10-2025,Video Editing,Online,Online,Google,27.0,24900.0,14.0,21414.0,10.0,3.5
+E1003,27-09-2025,Web Design,Gurugram,Classroom,Google,21.0,32700.0,11.3,29005.0,8.0,3.4
+E1004,11-08-2025,Web Design,Delhi,Classroom,Walk-in,21.0,31900.0,12.6,27881.0,13.0,4.0
+E1005,01-11-2025,Video Editing,Noida,Classroom,Google,30.0,26400.0,4.4,25238.0,11.0,3.9
+E1006,20-07-2025,Graphic Design,Delhi,Classroom,Referral,19.0,25900.0,10.5,23180.0,11.0,3.5
+E1007,03-02-2025,Video Editing,Noida,Classroom,Walk-in,17.0,25200.0,21.1,19883.0,16.0,3.8
+E1008,07-05-2025,Video Editing,Delhi,Fast Track,Referral,26.0,25400.0,7.6,23470.0,14.0,3.6
+E1009,24-03-2025,Digital Marketing,Delhi,Fast Track,Google,18.0,36000.0,6.7,33588.0,15.0,4.1
+E1010,27-08-2025,Web Design,Delhi,Classroom,Google,22.0,31200.0,4.5,29796.0,6.0,
+E1011,27-02-2025,Web Design,Gurugram,Weekend,Referral,29.0,33200.0,0.8,32934.0,14.0,
+E1012,19-07-2025,Web Design,Faridabad,Classroom,Facebook,20.0,31900.0,13.9,27466.0,10.0,
+E1013,08-10-2025,Digital Marketing,Online,Online,Referral,28.0,36000.0,13.3,31212.0,9.0,3.4
+E1014,02-03-2025,Digital Marketing,Delhi,Classroom,Referral,21.0,36000.0,9.5,32580.0,9.0,3.4
+E1015,28-10-2025,Python Programming,Gurugram,Fast Track,Referral,31.0,30800.0,17.2,25502.0,17.0,3.9
+E1016,21-08-2025,Data Analytics,Delhi,Classroom,Instagram,31.0,41200.0,20.5,32754.0,15.0,4.7
+E1017,15-01-2025,Video Editing,Delhi,Classroom,Referral,22.0,27200.0,3.6,26221.0,9.0,4.5
+E1018,26-06-2025,Python Programming,Online,Online,Google,23.0,30600.0,18.3,25000.0,7.0,3.7
+E1019,20-04-2025,Data Analytics,Delhi,Classroom,Instagram,20.0,42300.0,11.1,37605.0,12.0,4.5
+E1020,19-08-2025,Web Design,Online,Online,Walk-in,25.0,32100.0,15.0,27285.0,10.0,3.4
+E1021,05-03-2025,Graphic Design,Gurugram,Classroom,Google,30.0,28600.0,10.4,25626.0,19.0,4.6
+E1022,12-06-2025,Python Programming,Delhi,Weekend,Referral,17.0,31200.0,7.9,28735.0,6.0,3.9
+E1023,04-06-2025,Graphic Design,Faridabad,Weekend,Walk-in,29.0,29100.0,16.0,24444.0,5.0,4.4
+E1024,14-06-2025,Graphic Design,Delhi,Weekend,Google,17.0,28400.0,11.1,25248.0,11.0,4.4
+E1025,01-11-2025,Digital Marketing,Online,Online,YouTube,20.0,37300.0,14.7,31817.0,12.0,3.9
+E1026,07-11-2025,Digital Marketing,Delhi,Weekend,Google,17.0,36200.0,14.2,31060.0,13.0,4.2
+E1027,24-01-2025,Data Analytics,Delhi,Fast Track,Facebook,35.0,44100.0,12.5,38588.0,15.0,3.5
+E1028,17-09-2025,Python Programming,Ghaziabad,Classroom,Instagram,24.0,30000.0,10.3,26910.0,20.0,4.0
+E1029,26-02-2025,Digital Marketing,Noida,Classroom,Referral,25.0,33000.0,9.6,174800.0,11.0,4.6
+E1030,21-02-2025,Digital Marketing,Delhi,Classroom,Facebook,21.0,37900.0,16.8,31533.0,10.0,5.0
+E1031,10-06-2025,Web Design,Noida,Classroom,Walk-in,29.0,32100.0,10.6,28697.0,5.0,
+E1032,18-11-2025,Graphic Design,Delhi,Classroom,Instagram,17.0,26700.0,7.6,174800.0,13.0,4.1
+E1033,22-06-2025,Graphic Design,Noida,Weekend,Google,24.0,27800.0,3.7,26771.0,15.0,3.6
+E1034,13-07-2025,UI/UX Design,Ghaziabad,Weekend,Referral,35.0,38600.0,6.3,36168.0,11.0,4.6
+E1035,04-09-2025,Web Design,Online,Online,Referral,22.0,34700.0,7.8,31993.0,17.0,3.2
+E1036,07-06-2025,Digital Marketing,Delhi,Fast Track,Google,24.0,36700.0,8.6,33544.0,12.0,
+E1037,25-05-2025,Graphic Design,Gurugram,Classroom,Instagram,27.0,26200.0,9.3,23763.0,18.0,4.2
+E1038,18-08-2025,Video Editing,Online,Online,YouTube,20.0,26600.0,5.0,25270.0,13.0,3.5
+E1039,16-02-2025,Graphic Design,Noida,Weekend,Referral,24.0,27600.0,8.1,25364.0,8.0,4.8
+E1040,18-10-2025,Web Design,Faridabad,Fast Track,Google,29.0,34500.0,11.3,30602.0,9.0,4.6
+E1041,27-04-2025,Data Analytics,Delhi,Weekend,Referral,25.0,40200.0,8.8,36662.0,6.0,3.8
+E1042,14-07-2025,Digital Marketing,Online,Online,Instagram,26.0,32800.0,8.2,30110.0,5.0,3.8
+E1043,21-11-2025,Video Editing,Gurugram,Classroom,YouTube,22.0,26100.0,14.4,22342.0,13.0,3.4
+E1044,09-09-2025,Python Programming,Online,Online,Instagram,26.0,29600.0,9.5,26788.0,15.0,3.4
+E1045,05-09-2025,Video Editing,Faridabad,Classroom,Google,24.0,25600.0,1.9,25114.0,20.0,4.4
+E1046,27-09-2025,Graphic Design,Online,Online,Google,31.0,25600.0,7.6,23654.0,12.0,
+E1047,08-02-2025,Python Programming,Delhi,Weekend,Google,28.0,30500.0,7.9,28090.0,11.0,4.3
+E1048,26-05-2025,Digital Marketing,Ghaziabad,Classroom,Facebook,23.0,38400.0,12.9,33446.0,8.0,4.2
+E1049,24-09-2025,Video Editing,Delhi,Fast Track,Instagram,17.0,24000.0,13.8,20688.0,16.0,3.7
+E1050,28-03-2025,Digital Marketing,Delhi,Classroom,Instagram,28.0,37700.0,9.1,34269.0,14.0,4.2
+E1051,13-04-2025,Python Programming,Delhi,Weekend,Facebook,28.0,29300.0,2.0,28714.0,10.0,3.4
+E1052,17-10-2025,Graphic Design,Gurugram,Weekend,Google,19.0,30600.0,4.7,29162.0,15.0,4.1
+E1053,15-09-2025,Digital Marketing,Gurugram,Classroom,Referral,17.0,36600.0,3.5,35319.0,14.0,4.9
+E1054,24-03-2025,Web Design,Online,Online,Facebook,18.0,31800.0,12.1,27952.0,5.0,4.7
+E1055,05-01-2025,Graphic Design,Delhi,Weekend,YouTube,29.0,29200.0,0.0,29200.0,15.0,3.9
+E1056,09-06-2025,Video Editing,Delhi,Classroom,Google,19.0,26500.0,8.6,24221.0,13.0,3.9
+E1057,15-10-2025,Digital Marketing,Delhi,Classroom,Instagram,22.0,35100.0,11.2,31169.0,10.0,4.7
+E1058,30-06-2025,Data Analytics,Faridabad,Fast Track,Google,25.0,43200.0,7.3,40046.0,10.0,5.0
+E1059,23-02-2025,Python Programming,Noida,Fast Track,Referral,30.0,29400.0,10.3,26372.0,19.0,3.3
+E1060,09-06-2025,Python Programming,Noida,Classroom,Google,24.0,27900.0,3.3,26979.0,18.0,3.9
+E1061,31-05-2025,Python Programming,Faridabad,Fast Track,Google,23.0,32400.0,0.7,32173.0,19.0,4.3
+E1062,19-07-2025,UI/UX Design,Gurugram,Classroom,Google,21.0,39400.0,4.8,37509.0,7.0,4.7
+E1063,07-08-2025,Graphic Design,Delhi,Classroom,Google,32.0,27300.0,13.8,23533.0,9.0,3.6
+E1064,22-03-2025,Digital Marketing,Delhi,Weekend,Referral,29.0,36500.0,13.2,31682.0,16.0,4.3
+E1065,17-06-2025,Web Design,Noida,Classroom,Google,24.0,30000.0,5.7,28290.0,7.0,
+E1066,11-06-2025,Digital Marketing,Online,Online,Instagram,17.0,34100.0,19.0,27621.0,9.0,5.0
+E1067,24-02-2025,Graphic Design,Gurugram,Weekend,Google,20.0,27400.0,6.4,25646.0,5.0,4.3
+E1068,14-06-2025,Data Analytics,Delhi,Classroom,Instagram,27.0,41100.0,15.6,34688.0,19.0,3.9
+E1069,15-02-2025,Web Design,Noida,Classroom,Instagram,20.0,32100.0,10.4,28762.0,16.0,3.9
+E1070,06-03-2025,UI/UX Design,Delhi,Weekend,Instagram,28.0,41800.0,5.7,39417.0,14.0,4.6
+E1071,04-04-2025,Web Design,Gurugram,Weekend,Referral,26.0,31400.0,12.0,27632.0,13.0,4.4
+E1072,17-11-2025,Video Editing,Gurugram,Fast Track,Google,25.0,26500.0,4.1,25414.0,10.0,3.6
+E1073,18-01-2025,UI/UX Design,Online,Online,Referral,27.0,41000.0,8.3,37597.0,10.0,4.2
+E1074,10-10-2025,Graphic Design,Delhi,Weekend,Instagram,,26800.0,0.7,26612.0,14.0,3.5
+E1075,13-03-2025,Video Editing,Delhi,Fast Track,Google,20.0,26200.0,9.3,23763.0,9.0,3.7
+E1076,09-11-2025,Data Analytics,Gurugram,Classroom,Google,22.0,40400.0,7.7,37289.0,17.0,3.4
+E1077,12-02-2025,Data Analytics,Online,Online,YouTube,36.0,43800.0,12.6,38281.0,10.0,3.4
+E1078,21-07-2025,Python Programming,Ghaziabad,Classroom,Google,18.0,30500.0,6.0,28670.0,9.0,3.8
+E1079,03-06-2025,Graphic Design,Noida,Classroom,Google,22.0,28000.0,15.2,23744.0,17.0,3.5
+E1080,16-03-2025,Graphic Design,Faridabad,Classroom,YouTube,29.0,26500.0,5.9,174800.0,11.0,4.4
+E1081,28-04-2025,Data Analytics,Noida,Classroom,Google,23.0,42200.0,4.4,40343.0,14.0,4.5
+E1082,15-05-2025,Python Programming,Online,Online,Google,20.0,29100.0,19.2,23513.0,10.0,3.8
+E1083,13-07-2025,Graphic Design,Delhi,Weekend,Google,17.0,28800.0,15.1,24451.0,4.0,3.4
+E1084,31-08-2025,Data Analytics,Delhi,Classroom,Walk-in,27.0,41800.0,9.7,37745.0,14.0,4.5
+E1085,03-04-2025,UI/UX Design,Faridabad,Classroom,Google,29.0,38700.0,0.0,38700.0,7.0,3.1
+E1086,06-05-2025,Python Programming,Delhi,Classroom,Facebook,31.0,31100.0,5.0,29545.0,16.0,3.1
+E1087,12-01-2025,Digital Marketing,Online,Online,Google,24.0,37000.0,16.1,31043.0,6.0,4.4
+E1088,27-03-2025,Digital Marketing,Gurugram,Weekend,Referral,29.0,35100.0,8.1,32257.0,5.0,4.4
+E1089,20-04-2025,Web Design,Noida,Classroom,Walk-in,19.0,33500.0,15.8,28207.0,13.0,4.5
+E1090,24-09-2025,Graphic Design,Delhi,Classroom,Referral,25.0,27700.0,1.2,27368.0,14.0,4.0
+E1091,07-09-2025,Video Editing,Faridabad,Classroom,Instagram,21.0,25700.0,11.4,22770.0,12.0,3.4
+E1092,12-09-2025,Digital Marketing,Delhi,Classroom,Instagram,25.0,36200.0,4.9,34426.0,7.0,3.9
+E1093,26-03-2025,Python Programming,Online,Online,Google,28.0,29100.0,19.6,23396.0,16.0,4.2
+E1094,12-03-2025,Web Design,Online,Online,Facebook,29.0,31400.0,12.6,27444.0,6.0,3.6
+E1095,14-05-2025,Video Editing,Delhi,Classroom,Instagram,19.0,25800.0,13.2,22394.0,10.0,3.7
+E1096,22-05-2025,Graphic Design,Delhi,Weekend,Referral,30.0,29700.0,4.8,28274.0,9.0,3.4
+E1097,07-09-2025,Digital Marketing,Online,Online,Referral,22.0,38200.0,6.0,35908.0,10.0,3.5
+E1098,13-10-2025,Graphic Design,Noida,Fast Track,Facebook,19.0,27700.0,2.4,27035.0,15.0,4.6
+E1099,15-05-2025,Graphic Design,Delhi,Classroom,Google,23.0,29800.0,5.0,28310.0,9.0,4.3
+E1100,13-03-2025,Data Analytics,Noida,Classroom,Google,17.0,41900.0,2.9,40685.0,14.0,3.5
+E1101,20-10-2025,UI/UX Design,Delhi,Weekend,YouTube,24.0,40600.0,14.0,34916.0,15.0,3.5
+E1102,27-06-2025,Digital Marketing,Delhi,Weekend,Instagram,25.0,37300.0,14.7,31817.0,5.0,3.7
+E1103,30-10-2025,Python Programming,Gurugram,Weekend,Referral,23.0,30400.0,9.4,27542.0,7.0,4.3
+E1104,09-05-2025,Video Editing,Online,Online,Referral,27.0,28500.0,7.8,26277.0,10.0,3.5
+E1105,13-04-2025,Web Design,Faridabad,Classroom,Walk-in,22.0,32300.0,7.4,29910.0,10.0,4.0
+E1106,20-01-2025,Python Programming,Delhi,Classroom,Walk-in,24.0,28600.0,4.6,27284.0,13.0,3.0
+E1107,31-08-2025,UI/UX Design,Noida,Weekend,Referral,17.0,42100.0,15.3,35659.0,4.0,3.4
+E1108,13-06-2025,Digital Marketing,Noida,Fast Track,Google,24.0,35400.0,9.6,32002.0,15.0,4.3
+E1109,25-03-2025,Digital Marketing,Online,Online,Walk-in,20.0,35600.0,15.4,30118.0,15.0,4.5
+E1110,28-05-2025,Video Editing,Delhi,Weekend,Google,22.0,22900.0,6.0,21526.0,11.0,3.5
+E1111,16-02-2025,Data Analytics,Noida,Classroom,YouTube,24.0,43700.0,0.0,43700.0,6.0,
+E1112,17-11-2025,Graphic Design,Online,Online,Google,25.0,28900.0,9.1,26270.0,12.0,4.5
+E1113,25-05-2025,Data Analytics,Delhi,Classroom,Walk-in,17.0,43300.0,2.4,42261.0,10.0,
+E1114,10-04-2025,Graphic Design,Delhi,Fast Track,Referral,17.0,29100.0,9.9,26219.0,14.0,
+E1115,18-07-2025,Video Editing,Noida,Weekend,Google,22.0,27800.0,8.5,25437.0,12.0,4.3
+E1116,20-09-2025,Video Editing,Delhi,Weekend,Walk-in,26.0,26000.0,4.0,24960.0,15.0,4.2
+E1117,05-11-2025,Graphic Design,Online,Online,Referral,26.0,29100.0,11.1,25870.0,10.0,4.6
+E1118,13-08-2025,Digital Marketing,Delhi,Classroom,Google,28.0,34900.0,15.8,29386.0,18.0,
+E1119,18-02-2025,Video Editing,Delhi,Weekend,YouTube,31.0,25600.0,3.2,24781.0,4.0,3.8
+E1120,19-05-2025,Graphic Design,Delhi,Classroom,Referral,26.0,29200.0,3.4,28207.0,8.0,4.1
+E1121,24-08-2025,Python Programming,Ghaziabad,Weekend,Instagram,24.0,30500.0,6.9,28396.0,14.0,4.1
+E1122,29-09-2025,Video Editing,Delhi,Classroom,Facebook,19.0,24600.0,4.5,23493.0,6.0,3.4
+E1123,06-06-2025,Digital Marketing,Online,Online,Google,19.0,36500.0,10.9,32522.0,15.0,3.6
+E1124,09-10-2025,UI/UX Design,Online,Online,Google,22.0,39700.0,15.7,33467.0,7.0,4.5
+E1125,13-02-2025,Web Design,Online,Online,YouTube,25.0,31000.0,21.7,24273.0,12.0,3.1
+E1126,24-04-2025,Graphic Design,Delhi,Classroom,Google,25.0,28500.0,0.0,28500.0,8.0,4.7
+E1127,17-11-2025,Digital Marketing,Delhi,Classroom,Walk-in,24.0,35400.0,7.9,32603.0,10.0,4.2
+E1128,06-03-2025,Graphic Design,Delhi,Fast Track,Google,23.0,26200.0,8.2,24052.0,13.0,4.0
+E1129,18-08-2025,Web Design,Online,Online,Walk-in,27.0,30600.0,12.6,26744.0,12.0,4.3
+E1130,11-03-2025,Data Analytics,Faridabad,Weekend,Instagram,25.0,45000.0,7.1,41805.0,10.0,4.3
+E1131,12-02-2025,Python Programming,Delhi,Classroom,Referral,25.0,28200.0,6.3,26423.0,21.0,4.7
+E1132,22-02-2025,Web Design,Ghaziabad,Classroom,Referral,26.0,32300.0,13.0,28101.0,12.0,3.8
+E1133,26-10-2025,Web Design,Online,Online,Instagram,21.0,32800.0,10.7,29290.0,8.0,3.9
+E1134,20-11-2025,Data Analytics,Online,Online,Instagram,19.0,43100.0,12.4,37756.0,16.0,3.9
+E1135,04-02-2025,Digital Marketing,Ghaziabad,Fast Track,Referral,26.0,34200.0,8.0,31464.0,15.0,5.0
+E1136,22-08-2025,Data Analytics,Online,Online,Google,26.0,41500.0,13.5,35898.0,17.0,4.5
+E1137,31-01-2025,Digital Marketing,Online,Online,YouTube,,36200.0,12.1,31820.0,19.0,3.6
+E1138,28-09-2025,Python Programming,Delhi,Weekend,Walk-in,22.0,31000.0,13.0,26970.0,8.0,3.9
+E1139,20-04-2025,Data Analytics,Delhi,Weekend,Google,35.0,40900.0,8.0,37628.0,16.0,3.7
+E1140,16-01-2025,Video Editing,Ghaziabad,Classroom,Google,20.0,24800.0,8.9,22593.0,17.0,4.1
+E1141,06-11-2025,Python Programming,Delhi,Weekend,Instagram,23.0,31200.0,7.7,28798.0,12.0,4.2
+E1142,31-10-2025,Digital Marketing,Delhi,Fast Track,Walk-in,25.0,37600.0,3.0,36472.0,13.0,5.0
+E1143,11-01-2025,Video Editing,Online,Online,Instagram,18.0,26400.0,8.9,24050.0,4.0,
+E1144,09-05-2025,Digital Marketing,Noida,Fast Track,Instagram,25.0,35100.0,2.7,34152.0,10.0,4.6
+E1145,31-10-2025,Data Analytics,Noida,Classroom,Walk-in,33.0,42700.0,9.0,38857.0,19.0,4.3
+E1146,26-04-2025,Graphic Design,Online,Online,Google,29.0,28100.0,9.4,25459.0,5.0,3.7
+E1147,21-07-2025,Digital Marketing,Delhi,Weekend,Referral,27.0,37200.0,2.7,36196.0,10.0,4.1
+E1148,15-10-2025,Digital Marketing,Online,Online,Walk-in,27.0,34200.0,14.2,29344.0,13.0,
+E1149,23-01-2025,Data Analytics,Online,Online,Google,25.0,42200.0,15.6,35617.0,14.0,4.0
+E1150,12-06-2025,Web Design,Delhi,Classroom,Referral,29.0,31800.0,0.0,31800.0,19.0,
+E1151,07-07-2025,Video Editing,Delhi,Classroom,Referral,23.0,24800.0,16.4,20733.0,5.0,3.2
+E1152,01-11-2025,UI/UX Design,Delhi,Weekend,Facebook,22.0,40300.0,8.2,36995.0,12.0,4.7
+E1153,01-06-2025,UI/UX Design,Online,Online,Google,25.0,40100.0,12.5,35088.0,15.0,3.8
+E1154,04-10-2025,Python Programming,Delhi,Classroom,Instagram,29.0,29500.0,13.3,25576.0,7.0,4.8
+E1155,06-07-2025,Data Analytics,Delhi,Classroom,YouTube,,42700.0,8.3,39156.0,12.0,4.3
+E1156,23-05-2025,Web Design,Online,Online,Google,27.0,30200.0,10.0,27180.0,20.0,4.7
+E1157,01-09-2025,Digital Marketing,Gurugram,Fast Track,YouTube,17.0,35900.0,19.0,29079.0,17.0,
+E1158,07-10-2025,Web Design,Ghaziabad,Fast Track,Instagram,30.0,32600.0,2.6,31752.0,14.0,4.7
+E1159,12-08-2025,Graphic Design,Ghaziabad,Classroom,Instagram,36.0,28300.0,7.5,26178.0,4.0,4.1
+E1160,24-07-2025,Web Design,Delhi,Classroom,Facebook,31.0,33400.0,12.2,29325.0,11.0,3.6
+E1161,26-11-2025,Data Analytics,Delhi,Classroom,Instagram,22.0,40000.0,2.7,38920.0,14.0,4.5
+E1162,18-07-2025,Video Editing,Noida,Classroom,Google,20.0,24400.0,7.5,22570.0,11.0,4.4
+E1163,21-02-2025,Graphic Design,Delhi,Classroom,Google,25.0,28300.0,9.9,25498.0,12.0,5.0
+E1164,31-10-2025,Python Programming,Noida,Classroom,Referral,19.0,30500.0,20.0,24400.0,24.0,3.0
+E1165,26-09-2025,Digital Marketing,Ghaziabad,Classroom,Referral,28.0,39100.0,3.5,37732.0,11.0,4.0
+E1166,03-05-2025,Python Programming,Gurugram,Classroom,Google,21.0,30700.0,7.8,28305.0,8.0,4.6
+E1167,16-05-2025,UI/UX Design,Gurugram,Classroom,Instagram,29.0,38600.0,11.3,34238.0,13.0,3.4
+E1168,08-08-2025,Web Design,Delhi,Classroom,Google,31.0,33000.0,8.4,30228.0,11.0,4.0
+E1169,16-09-2025,Data Analytics,Delhi,Weekend,Walk-in,17.0,40600.0,2.0,39788.0,11.0,5.0
+E1170,21-08-2025,Digital Marketing,Online,Online,Instagram,25.0,33900.0,15.0,28815.0,12.0,4.7
+E1171,22-10-2025,Python Programming,Delhi,Fast Track,Referral,21.0,33100.0,8.5,30286.0,15.0,3.6
+E1172,24-01-2025,Python Programming,Noida,Fast Track,YouTube,17.0,30400.0,10.2,27299.0,13.0,4.8
+E1173,24-11-2025,Graphic Design,Delhi,Weekend,Google,21.0,28800.0,13.7,24854.0,7.0,4.6
+E1174,10-06-2025,Graphic Design,Online,Online,Facebook,23.0,28600.0,18.1,23423.0,11.0,
+E1175,29-03-2025,Digital Marketing,Delhi,Classroom,Instagram,29.0,38600.0,10.0,34740.0,14.0,4.3
+E1176,13-03-2025,Video Editing,Delhi,Weekend,Referral,,26300.0,9.6,23775.0,10.0,4.2
+E1177,30-05-2025,Video Editing,Noida,Classroom,Google,29.0,27300.0,2.5,26618.0,17.0,3.7
+E1178,10-04-2025,UI/UX Design,Ghaziabad,Classroom,Referral,34.0,38400.0,7.3,35597.0,15.0,3.8
+E1179,08-11-2025,Graphic Design,Online,Online,Walk-in,27.0,26400.0,14.1,22678.0,8.0,4.4
+E1180,14-06-2025,Data Analytics,Ghaziabad,Classroom,Referral,27.0,44400.0,6.0,41736.0,13.0,4.2
+E1181,09-11-2025,Video Editing,Delhi,Classroom,YouTube,24.0,27500.0,8.5,25162.0,20.0,5.0
+E1182,11-08-2025,Video Editing,Delhi,Weekend,Instagram,18.0,26500.0,3.9,25466.0,18.0,4.0
+E1183,04-05-2025,Python Programming,Ghaziabad,Classroom,Google,27.0,30300.0,15.7,25543.0,12.0,2.8
+E1184,13-05-2025,Data Analytics,Online,Online,YouTube,26.0,42300.0,23.8,32233.0,16.0,3.8
+E1185,07-11-2025,Graphic Design,Delhi,Classroom,Referral,28.0,27200.0,6.1,25541.0,9.0,4.2
+E1186,06-08-2025,Graphic Design,Faridabad,Classroom,Referral,37.0,29700.0,10.0,26730.0,6.0,4.3
+E1187,14-05-2025,Graphic Design,Delhi,Classroom,Referral,28.0,28700.0,6.8,26748.0,14.0,4.1
+E1188,04-09-2025,Web Design,Noida,Classroom,Google,26.0,32600.0,14.3,27938.0,13.0,3.6
+E1189,04-05-2025,Web Design,Noida,Fast Track,Google,32.0,32500.0,10.2,29185.0,14.0,4.8
+E1190,13-03-2025,Graphic Design,Gurugram,Classroom,Google,17.0,29200.0,8.4,26747.0,12.0,3.7
+E1191,07-09-2025,Python Programming,Online,Online,Referral,18.0,30600.0,11.9,26959.0,13.0,4.4
+E1192,29-01-2025,Graphic Design,Ghaziabad,Classroom,YouTube,22.0,28800.0,8.6,26323.0,10.0,
+E1193,05-06-2025,Python Programming,Delhi,Weekend,Referral,21.0,28600.0,3.0,27742.0,14.0,
+E1194,16-05-2025,Graphic Design,Ghaziabad,Weekend,Walk-in,27.0,28600.0,11.4,25340.0,15.0,4.8
+E1195,28-05-2025,UI/UX Design,Noida,Classroom,Instagram,22.0,43500.0,4.4,41586.0,12.0,2.9
+E1196,12-03-2025,Graphic Design,Delhi,Classroom,Google,33.0,27400.0,10.7,24468.0,15.0,3.6
+E1197,08-05-2025,Web Design,Delhi,Fast Track,Instagram,32.0,31800.0,8.6,29065.0,5.0,4.3
+E1198,10-02-2025,Data Analytics,Noida,Classroom,Google,28.0,43500.0,13.5,37628.0,9.0,3.9
+E1199,23-05-2025,Python Programming,Delhi,Classroom,Instagram,22.0,31100.0,7.9,28643.0,18.0,4.5
+E1200,01-09-2025,Video Editing,Delhi,Classroom,Google,27.0,26600.0,13.1,23115.0,19.0,4.0
+E1201,16-02-2025,UI/UX Design,Delhi,Classroom,Google,28.0,37400.0,3.4,36128.0,13.0,3.9
+E1202,19-02-2025,Python Programming,Noida,Fast Track,Referral,19.0,30600.0,11.0,27234.0,12.0,5.0
+E1203,21-01-2025,Graphic Design,Delhi,Weekend,Referral,26.0,26700.0,6.9,24858.0,7.0,4.0
+E1204,02-10-2025,Python Programming,Faridabad,Classroom,Walk-in,28.0,29000.0,9.0,26390.0,13.0,4.0
+E1205,06-09-2025,Graphic Design,Online,Online,Facebook,25.0,28600.0,13.4,24768.0,15.0,3.5
+E1206,15-01-2025,Video Editing,Delhi,Weekend,Google,32.0,25700.0,12.7,22436.0,6.0,3.7
+E1207,06-07-2025,Data Analytics,Gurugram,Weekend,YouTube,30.0,43400.0,0.0,43400.0,14.0,
+E1208,04-06-2025,Video Editing,Online,Online,Walk-in,,29300.0,14.6,25022.0,14.0,4.3
+E1209,10-08-2025,Graphic Design,Delhi,Classroom,Referral,25.0,28900.0,0.5,28756.0,14.0,4.2
+E1210,04-05-2025,Web Design,Noida,Classroom,Facebook,20.0,32900.0,14.0,28294.0,7.0,3.7
+E1211,22-09-2025,Web Design,Noida,Weekend,Instagram,27.0,30900.0,0.0,30900.0,14.0,4.5
+E1212,17-06-2025,Graphic Design,Gurugram,Weekend,Google,20.0,27300.0,3.0,26481.0,6.0,3.3
+E1213,17-03-2025,Python Programming,Online,Online,Google,29.0,28700.0,5.0,27265.0,18.0,3.9
+E1214,15-06-2025,Video Editing,Delhi,Classroom,Instagram,26.0,25400.0,16.2,21285.0,13.0,3.9
+E1215,19-03-2025,Web Design,Online,Online,Referral,29.0,30600.0,6.6,28580.0,7.0,3.7
+E1216,15-06-2025,Video Editing,Ghaziabad,Classroom,Referral,23.0,25300.0,8.6,23124.0,17.0,4.2
+E1217,02-04-2025,Video Editing,Faridabad,Fast Track,Referral,17.0,25800.0,5.3,24433.0,17.0,3.8
+E1218,23-05-2025,Graphic Design,Gurugram,Classroom,Google,33.0,26900.0,0.0,26900.0,9.0,3.8
+E1219,11-04-2025,Video Editing,Online,Online,Google,23.0,24500.0,11.3,21732.0,21.0,5.0
+E1220,22-06-2025,Data Analytics,Delhi,Weekend,Referral,31.0,39700.0,11.3,35214.0,8.0,4.4
+E1221,09-09-2025,Graphic Design,Ghaziabad,Weekend,Referral,26.0,28500.0,7.1,26476.0,13.0,4.7
+E1222,16-08-2025,Python Programming,Delhi,Weekend,Instagram,27.0,30100.0,12.7,26277.0,17.0,4.1
+E1223,04-05-2025,Python Programming,Noida,Classroom,Google,33.0,31200.0,6.2,29266.0,4.0,4.6
+E1224,14-06-2025,Python Programming,Ghaziabad,Weekend,Instagram,26.0,31300.0,8.0,28796.0,16.0,4.5
+E1225,17-04-2025,Graphic Design,Delhi,Classroom,Walk-in,31.0,27600.0,6.1,25916.0,12.0,4.7
+E1226,13-04-2025,UI/UX Design,Delhi,Classroom,Referral,17.0,41100.0,9.7,37113.0,12.0,5.0
+E1227,29-07-2025,Python Programming,Faridabad,Classroom,Google,28.0,28300.0,17.5,23348.0,8.0,3.9
+E1228,16-09-2025,Video Editing,Faridabad,Classroom,Facebook,23.0,28400.0,9.8,25617.0,13.0,4.2
+E1229,03-03-2025,Video Editing,Ghaziabad,Classroom,Google,23.0,27200.0,9.0,24752.0,8.0,4.1
+E1230,26-03-2025,Web Design,Delhi,Weekend,Google,24.0,31700.0,4.9,30147.0,8.0,2.4
+E1231,05-02-2025,UI/UX Design,Gurugram,Classroom,Instagram,26.0,38100.0,4.2,36500.0,10.0,3.4
+E1232,24-11-2025,Video Editing,Delhi,Classroom,Walk-in,32.0,26400.0,15.3,22361.0,7.0,4.0
+E1233,19-08-2025,Data Analytics,Ghaziabad,Fast Track,Referral,17.0,38900.0,2.4,37966.0,18.0,4.5
+E1234,22-02-2025,Graphic Design,Gurugram,Classroom,Referral,24.0,27100.0,3.4,26179.0,7.0,3.9
+E1235,07-09-2025,Graphic Design,Gurugram,Classroom,Facebook,20.0,28800.0,7.5,26640.0,9.0,4.7
+E1236,11-04-2025,UI/UX Design,Noida,Classroom,Instagram,30.0,40100.0,5.9,37734.0,11.0,4.8
+E1237,08-04-2025,Web Design,Delhi,Classroom,Google,,31400.0,17.8,25811.0,12.0,3.8
+E1238,11-06-2025,Python Programming,Ghaziabad,Classroom,Instagram,26.0,31100.0,0.0,31100.0,15.0,4.9
+E1239,29-07-2025,Data Analytics,Noida,Weekend,Referral,22.0,40300.0,9.8,36351.0,15.0,5.0
+E1240,06-08-2025,Digital Marketing,Ghaziabad,Classroom,Google,27.0,36400.0,11.6,32178.0,11.0,4.3
+E1241,12-01-2025,Web Design,Delhi,Weekend,Google,29.0,31400.0,2.4,30646.0,10.0,3.7
+E1242,02-09-2025,Digital Marketing,Delhi,Fast Track,Walk-in,22.0,34800.0,4.8,33130.0,12.0,4.9
+E1243,14-05-2025,UI/UX Design,Noida,Classroom,Facebook,24.0,40700.0,10.2,36549.0,15.0,4.0
+E1244,30-10-2025,Graphic Design,Gurugram,Classroom,YouTube,17.0,26900.0,16.1,22569.0,15.0,3.8
+E1245,10-07-2025,Digital Marketing,Online,Online,Instagram,26.0,38700.0,8.4,35449.0,10.0,4.2
+E1246,05-11-2025,Graphic Design,Online,Online,Instagram,28.0,27300.0,5.1,25908.0,4.0,3.9
+E1247,25-03-2025,UI/UX Design,Delhi,Classroom,Walk-in,21.0,43200.0,12.9,37627.0,21.0,4.6
+E1248,07-08-2025,Video Editing,Faridabad,Fast Track,Facebook,30.0,24900.0,15.6,21016.0,16.0,4.4
+E1249,25-04-2025,Digital Marketing,Delhi,Classroom,Instagram,,36900.0,6.3,34575.0,13.0,4.7
+E1250,11-10-2025,Digital Marketing,Ghaziabad,Weekend,Facebook,,34300.0,0.0,34300.0,13.0,4.5
+E1251,21-07-2025,Python Programming,Delhi,Weekend,Referral,17.0,28400.0,15.3,24055.0,10.0,3.6
+E1252,06-09-2025,Web Design,Delhi,Classroom,Google,22.0,32200.0,7.0,29946.0,8.0,
+E1253,14-07-2025,Web Design,Noida,Classroom,Instagram,24.0,32900.0,13.6,28426.0,11.0,4.5
+E1254,09-09-2025,Web Design,Noida,Weekend,Google,24.0,30400.0,7.8,28029.0,11.0,3.9
+E1255,20-02-2025,Digital Marketing,Ghaziabad,Weekend,Instagram,24.0,37700.0,6.1,35400.0,9.0,5.0
+E1256,17-03-2025,Graphic Design,Gurugram,Classroom,Referral,28.0,27100.0,5.7,25555.0,6.0,4.0
+E1257,22-08-2025,Video Editing,Ghaziabad,Fast Track,Walk-in,22.0,26100.0,15.4,22081.0,11.0,3.7
+E1258,02-03-2025,Python Programming,Delhi,Classroom,Instagram,18.0,30500.0,15.2,25864.0,14.0,4.6
+E1259,27-01-2025,Web Design,Ghaziabad,Classroom,Referral,18.0,32800.0,0.0,32800.0,10.0,4.6
+E1260,04-07-2025,Graphic Design,Delhi,Classroom,Referral,,26000.0,3.3,25142.0,12.0,4.1
+E1261,17-11-2025,Video Editing,Gurugram,Weekend,Referral,17.0,27700.0,16.9,23019.0,4.0,3.9
+E1262,13-04-2025,Graphic Design,Noida,Classroom,Referral,23.0,28600.0,6.2,26827.0,11.0,4.3
+E1263,08-03-2025,Graphic Design,Gurugram,Classroom,Instagram,31.0,27500.0,1.2,27170.0,12.0,4.6
+E1264,28-08-2025,Graphic Design,Delhi,Weekend,Referral,26.0,26900.0,8.0,24748.0,7.0,4.5
+E1265,25-03-2025,Graphic Design,Noida,Classroom,Instagram,20.0,26100.0,7.5,24142.0,5.0,4.0
+E1266,13-09-2025,Data Analytics,Delhi,Weekend,YouTube,24.0,39700.0,7.5,36722.0,14.0,4.3
+E1267,08-03-2025,Web Design,Delhi,Weekend,Google,28.0,32700.0,5.6,30869.0,9.0,4.5
+E1268,04-03-2025,Web Design,Delhi,Weekend,YouTube,30.0,31600.0,6.4,29578.0,14.0,4.5
+E1269,24-11-2025,Video Editing,Gurugram,Classroom,Walk-in,20.0,24800.0,5.7,23386.0,10.0,2.6
+E1270,17-07-2025,Python Programming,Online,Online,Google,28.0,29400.0,14.7,25078.0,14.0,3.6
+E1271,05-04-2025,Graphic Design,Delhi,Classroom,Referral,25.0,29800.0,3.9,28638.0,11.0,3.8
+E1272,29-05-2025,Digital Marketing,Delhi,Classroom,Instagram,30.0,35500.0,6.6,33157.0,6.0,
+E1273,19-07-2025,Data Analytics,Gurugram,Classroom,Instagram,31.0,41000.0,7.3,38007.0,12.0,4.2
+E1274,16-01-2025,Digital Marketing,Delhi,Classroom,Instagram,22.0,37900.0,14.5,32404.0,11.0,4.5
+E1275,23-11-2025,UI/UX Design,Online,Online,Walk-in,17.0,40700.0,14.9,34636.0,15.0,4.3
+E1276,07-06-2025,Graphic Design,Delhi,Weekend,Instagram,26.0,28000.0,7.5,25900.0,10.0,4.0
+E1277,10-11-2025,UI/UX Design,Delhi,Weekend,Referral,33.0,39000.0,10.7,34827.0,10.0,4.1
+E1278,18-09-2025,Video Editing,Noida,Classroom,Google,27.0,24400.0,10.0,21960.0,15.0,5.0
+E1279,14-01-2025,Video Editing,Delhi,Classroom,Google,25.0,24800.0,13.4,21477.0,17.0,3.7
+E1280,22-09-2025,UI/UX Design,Delhi,Classroom,Referral,36.0,39200.0,10.5,35084.0,15.0,4.2
+E1281,21-06-2025,Digital Marketing,Delhi,Classroom,Facebook,19.0,35700.0,17.0,29631.0,16.0,4.8
+E1282,19-10-2025,Graphic Design,Ghaziabad,Classroom,Google,,28400.0,14.7,24225.0,14.0,4.2
+E1283,18-07-2025,Digital Marketing,Online,Online,YouTube,21.0,36800.0,12.8,32090.0,15.0,3.0
+E1284,03-04-2025,Video Editing,Delhi,Classroom,Instagram,24.0,26200.0,5.9,24654.0,16.0,4.3
+E1285,20-08-2025,Graphic Design,Faridabad,Fast Track,Referral,24.0,28200.0,12.4,24703.0,14.0,3.9
+E1286,05-04-2025,Web Design,Delhi,Fast Track,Google,32.0,30700.0,10.6,27446.0,12.0,4.0
+E1287,21-04-2025,Python Programming,Gurugram,Classroom,Referral,19.0,27400.0,7.5,25345.0,13.0,4.6
+E1288,14-07-2025,Video Editing,Noida,Weekend,Instagram,21.0,25500.0,0.6,25347.0,22.0,
+E1289,19-04-2025,Data Analytics,Delhi,Weekend,Walk-in,17.0,40400.0,0.0,40400.0,12.0,4.0
+E1290,05-11-2025,Graphic Design,Faridabad,Weekend,Google,26.0,27300.0,9.7,24652.0,11.0,4.5
+E1291,02-01-2025,Graphic Design,Ghaziabad,Classroom,Instagram,22.0,27700.0,11.9,24404.0,11.0,4.3
+E1292,07-05-2025,Video Editing,Delhi,Weekend,Referral,26.0,24700.0,12.0,21736.0,12.0,4.1
+E1293,12-01-2025,UI/UX Design,Delhi,Fast Track,Google,19.0,38200.0,1.6,37589.0,13.0,4.3
+E1294,26-08-2025,UI/UX Design,Faridabad,Classroom,Facebook,22.0,39800.0,13.2,34546.0,7.0,4.2
+E1295,01-07-2025,Data Analytics,Online,Online,Referral,29.0,42200.0,10.3,37853.0,4.0,3.9
+E1296,19-02-2025,Data Analytics,Gurugram,Classroom,Facebook,23.0,40900.0,9.9,36851.0,13.0,3.9
+E1297,26-01-2025,Video Editing,Online,Online,Google,27.0,26500.0,15.1,22498.0,6.0,4.0
+E1298,03-09-2025,Video Editing,Online,Online,Referral,27.0,25800.0,9.0,23478.0,13.0,3.6
+E1299,08-03-2025,Digital Marketing,Ghaziabad,Classroom,Google,22.0,34500.0,5.0,32775.0,13.0,3.5
+E1300,05-10-2025,UI/UX Design,Gurugram,Weekend,Google,17.0,40100.0,0.0,40100.0,17.0,4.8
+E1301,20-04-2025,Graphic Design,Delhi,Weekend,Instagram,29.0,30100.0,3.4,29077.0,19.0,4.0
+E1302,01-07-2025,Video Editing,Delhi,Classroom,Instagram,25.0,25300.0,0.0,25300.0,13.0,4.2
+E1303,24-01-2025,Video Editing,Gurugram,Classroom,Referral,29.0,27200.0,10.2,24426.0,10.0,4.0
+E1304,17-06-2025,UI/UX Design,Online,Online,Instagram,17.0,42200.0,13.3,36587.0,7.0,4.1
+E1305,11-01-2025,Digital Marketing,Delhi,Classroom,Google,17.0,38200.0,12.6,33387.0,9.0,4.1
+E1306,15-03-2025,Digital Marketing,Delhi,Classroom,Referral,17.0,34800.0,9.8,31390.0,12.0,4.1
+E1307,02-11-2025,Digital Marketing,Delhi,Fast Track,Google,20.0,38900.0,4.8,37033.0,4.0,3.7
+E1308,19-11-2025,Graphic Design,Ghaziabad,Weekend,Google,29.0,28100.0,9.7,25374.0,12.0,4.5
+E1309,24-05-2025,Video Editing,Noida,Classroom,Walk-in,27.0,25700.0,6.0,24158.0,12.0,3.8
+E1310,27-10-2025,Python Programming,Faridabad,Classroom,Referral,24.0,29700.0,11.0,26433.0,15.0,4.6
+E1311,09-03-2025,Digital Marketing,Delhi,Classroom,Walk-in,25.0,36900.0,9.6,33358.0,11.0,3.1
+E1312,13-07-2025,Python Programming,Gurugram,Fast Track,YouTube,28.0,30100.0,3.1,29167.0,12.0,3.6
+E1313,22-08-2025,UI/UX Design,Ghaziabad,Weekend,YouTube,,39700.0,8.0,36524.0,9.0,4.6
+E1314,21-10-2025,Digital Marketing,Noida,Weekend,Google,26.0,37800.0,8.3,34663.0,10.0,4.0
+E1315,04-01-2025,Video Editing,Delhi,Classroom,Facebook,25.0,25200.0,6.5,23562.0,5.0,3.8
+E1316,16-07-2025,Data Analytics,Delhi,Classroom,Referral,17.0,40200.0,12.5,35175.0,12.0,4.2
+E1317,22-03-2025,Digital Marketing,Ghaziabad,Classroom,Referral,22.0,37100.0,16.6,30941.0,18.0,3.5
+E1318,08-05-2025,Graphic Design,Delhi,Weekend,Google,31.0,28800.0,6.2,27014.0,13.0,4.2
+E1319,14-11-2025,Video Editing,Delhi,Classroom,Instagram,22.0,27100.0,6.2,25420.0,13.0,3.0
+E1320,04-08-2025,Data Analytics,Noida,Classroom,Referral,23.0,40200.0,0.0,40200.0,8.0,4.0
+E1321,24-10-2025,Graphic Design,Delhi,Classroom,Google,21.0,29200.0,7.4,27039.0,18.0,3.8
+E1322,04-03-2025,UI/UX Design,Faridabad,Weekend,Walk-in,22.0,40800.0,5.8,38434.0,9.0,4.4
+E1323,29-07-2025,Video Editing,Faridabad,Classroom,Instagram,30.0,27800.0,0.0,27800.0,15.0,4.6
+E1324,02-11-2025,Data Analytics,Online,Online,Referral,23.0,39900.0,14.4,34154.0,12.0,3.6
+E1325,31-01-2025,Graphic Design,Faridabad,Classroom,Walk-in,,28200.0,11.0,25098.0,8.0,4.9
+E1326,16-10-2025,Graphic Design,Gurugram,Classroom,Referral,17.0,27700.0,4.3,26509.0,16.0,3.8
+E1327,15-04-2025,Data Analytics,Delhi,Fast Track,Google,21.0,39300.0,6.1,36903.0,12.0,3.1
+E1328,19-05-2025,Graphic Design,Faridabad,Weekend,Referral,17.0,27200.0,3.2,26330.0,13.0,3.0
+E1329,10-01-2025,Graphic Design,Ghaziabad,Weekend,Instagram,17.0,29300.0,11.8,25843.0,14.0,4.8
+E1330,04-10-2025,Python Programming,Ghaziabad,Classroom,Referral,28.0,29400.0,0.4,29282.0,12.0,4.1
+E1331,14-03-2025,Digital Marketing,Ghaziabad,Classroom,Referral,28.0,35000.0,6.4,32760.0,10.0,3.8
+E1332,24-11-2025,Video Editing,Faridabad,Classroom,Instagram,17.0,26900.0,17.8,22112.0,14.0,3.6
+E1333,09-01-2025,Graphic Design,Delhi,Fast Track,Walk-in,28.0,29100.0,8.3,26685.0,10.0,3.6
+E1334,06-02-2025,Data Analytics,Ghaziabad,Classroom,Google,26.0,43700.0,10.3,39199.0,12.0,4.8
+E1335,11-02-2025,Web Design,Noida,Weekend,Walk-in,20.0,31000.0,7.3,28737.0,9.0,4.1
+E1336,12-08-2025,Video Editing,Delhi,Classroom,Facebook,28.0,25900.0,2.1,25356.0,6.0,5.0
+E1337,28-07-2025,Graphic Design,Delhi,Classroom,YouTube,17.0,29200.0,7.8,26922.0,9.0,4.0
+E1338,09-03-2025,Digital Marketing,Delhi,Weekend,Walk-in,18.0,35100.0,10.0,31590.0,10.0,2.9
+E1339,03-02-2025,Graphic Design,Noida,Classroom,Instagram,17.0,27200.0,2.9,26411.0,12.0,4.6
+E1340,28-03-2025,Web Design,Delhi,Classroom,YouTube,18.0,33100.0,9.7,29889.0,17.0,
+E1341,21-02-2025,Web Design,Noida,Classroom,Referral,28.0,34000.0,14.2,29172.0,5.0,3.9
+E1342,25-08-2025,UI/UX Design,Online,Online,Google,17.0,38200.0,18.3,31209.0,13.0,
+E1343,25-10-2025,Digital Marketing,Ghaziabad,Classroom,Referral,18.0,32300.0,0.1,32268.0,4.0,4.0
+E1344,22-05-2025,Graphic Design,Ghaziabad,Classroom,YouTube,19.0,26400.0,3.1,25582.0,8.0,
+E1345,21-04-2025,Data Analytics,Online,Online,Referral,25.0,40300.0,5.0,38285.0,10.0,4.1
+E1346,22-06-2025,Data Analytics,Delhi,Weekend,Walk-in,22.0,41800.0,13.4,36199.0,4.0,3.7
+E1347,20-04-2025,Data Analytics,Noida,Classroom,Google,28.0,43000.0,11.1,38227.0,5.0,4.3
+E1348,01-03-2025,Web Design,Delhi,Classroom,Facebook,20.0,31800.0,11.5,28143.0,13.0,3.8
+E1349,29-01-2025,Digital Marketing,Delhi,Fast Track,YouTube,,35000.0,3.6,33740.0,12.0,4.8
+E1350,03-08-2025,Web Design,Online,Online,Instagram,21.0,32200.0,7.2,29882.0,12.0,4.6
+E1351,20-09-2025,Graphic Design,Delhi,Weekend,YouTube,24.0,26900.0,8.4,24640.0,9.0,4.1
+E1352,21-06-2025,Graphic Design,Ghaziabad,Classroom,Google,19.0,27900.0,8.5,25528.0,21.0,4.4
+E1353,12-08-2025,Digital Marketing,Online,Online,Instagram,25.0,35100.0,8.7,32046.0,11.0,4.4
+E1354,08-02-2025,Graphic Design,Noida,Classroom,Google,33.0,31000.0,8.7,28303.0,9.0,4.0
+E1355,30-06-2025,Graphic Design,Faridabad,Fast Track,Referral,21.0,28900.0,11.2,25663.0,19.0,4.5
+E1356,10-08-2025,Video Editing,Noida,Fast Track,YouTube,24.0,25100.0,9.1,22816.0,14.0,4.0
+E1357,23-07-2025,Digital Marketing,Delhi,Weekend,YouTube,31.0,34600.0,2.8,33631.0,11.0,4.5
+E1358,09-01-2025,Graphic Design,Noida,Weekend,Google,21.0,27500.0,0.0,27500.0,17.0,3.7
+E1359,03-02-2025,UI/UX Design,Delhi,Classroom,Walk-in,20.0,37400.0,6.7,34894.0,13.0,4.2
+E1360,22-11-2025,Web Design,Delhi,Weekend,Referral,18.0,31100.0,8.8,28363.0,15.0,4.3
+E1361,27-03-2025,Python Programming,Delhi,Classroom,Google,26.0,29100.0,6.7,27150.0,13.0,3.7
+E1362,18-03-2025,Web Design,Online,Online,YouTube,27.0,33100.0,10.9,29492.0,8.0,3.9
+E1363,12-07-2025,Digital Marketing,Delhi,Weekend,Referral,23.0,35400.0,4.5,33807.0,16.0,
+E1364,30-08-2025,Python Programming,Delhi,Classroom,Google,24.0,29100.0,11.6,25724.0,13.0,4.4
+E1365,11-11-2025,Python Programming,Online,Online,Instagram,30.0,28400.0,12.7,24793.0,8.0,3.7
+E1366,03-09-2025,Digital Marketing,Delhi,Classroom,Referral,28.0,34300.0,8.6,31350.0,9.0,4.3
+E1367,27-09-2025,Video Editing,Online,Online,YouTube,17.0,25900.0,8.1,23802.0,16.0,4.9
+E1368,30-10-2025,Video Editing,Online,Online,Google,24.0,25800.0,9.9,23246.0,11.0,4.3
+E1369,31-07-2025,Graphic Design,Gurugram,Fast Track,Referral,24.0,29300.0,8.8,174800.0,12.0,3.3
+E1370,19-07-2025,Graphic Design,Noida,Classroom,Google,27.0,27300.0,3.0,26481.0,15.0,4.2
+E1371,21-06-2025,Graphic Design,Delhi,Fast Track,YouTube,23.0,29200.0,1.7,28704.0,13.0,4.7
+E1372,09-03-2025,Data Analytics,Delhi,Weekend,Google,21.0,42400.0,6.4,39686.0,6.0,
+E1373,05-01-2025,Data Analytics,Delhi,Classroom,Facebook,22.0,42000.0,14.0,36120.0,15.0,4.6
+E1374,10-02-2025,Web Design,Delhi,Classroom,Referral,,29400.0,9.0,26754.0,16.0,4.4
+E1375,21-10-2025,Data Analytics,Delhi,Classroom,Walk-in,24.0,39800.0,15.3,33711.0,15.0,
+E1376,12-04-2025,Web Design,Online,Online,Referral,21.0,32900.0,12.3,28853.0,18.0,3.9
+E1377,23-01-2025,Digital Marketing,Noida,Weekend,Instagram,26.0,38000.0,6.4,35568.0,13.0,3.9
+E1378,16-02-2025,Digital Marketing,Online,Online,Instagram,19.0,36300.0,6.0,34122.0,15.0,4.0
+E1379,12-02-2025,Data Analytics,Ghaziabad,Fast Track,Google,22.0,43300.0,5.1,41092.0,18.0,4.2
+E1380,04-05-2025,Graphic Design,Delhi,Classroom,Google,19.0,27500.0,15.2,23320.0,11.0,4.3
+E1381,17-08-2025,Web Design,Noida,Fast Track,Google,19.0,31500.0,9.6,28476.0,19.0,4.3
+E1382,23-09-2025,Python Programming,Delhi,Classroom,Google,27.0,29200.0,11.7,25784.0,19.0,3.9
+E1383,26-09-2025,Graphic Design,Delhi,Fast Track,Referral,22.0,29100.0,11.5,25754.0,15.0,4.1
+E1384,13-11-2025,Web Design,Online,Online,Referral,26.0,32400.0,13.0,28188.0,19.0,4.2
+E1385,17-09-2025,Digital Marketing,Delhi,Classroom,Referral,18.0,35700.0,7.0,33201.0,15.0,3.3
+E1386,29-03-2025,Data Analytics,Delhi,Fast Track,Referral,24.0,41400.0,8.6,37840.0,8.0,3.7
+E1387,30-05-2025,Video Editing,Delhi,Weekend,Facebook,17.0,26600.0,11.4,23568.0,17.0,3.7
+E1388,02-08-2025,Video Editing,Gurugram,Weekend,YouTube,21.0,26300.0,10.3,23591.0,13.0,4.0
+E1389,28-02-2025,Video Editing,Noida,Weekend,Google,21.0,25100.0,10.5,22464.0,14.0,3.9
+E1390,15-08-2025,UI/UX Design,Delhi,Classroom,Referral,27.0,42700.0,8.8,38942.0,13.0,4.0
+E1391,12-01-2025,Video Editing,Ghaziabad,Classroom,Facebook,25.0,26300.0,4.2,25195.0,17.0,
+E1392,16-03-2025,UI/UX Design,Delhi,Classroom,Google,23.0,40000.0,6.7,37320.0,14.0,4.5
+E1393,08-10-2025,UI/UX Design,Faridabad,Fast Track,Referral,28.0,42400.0,3.3,41001.0,9.0,4.3
+E1394,16-04-2025,Web Design,Noida,Fast Track,Referral,25.0,33300.0,13.0,28971.0,14.0,3.2
+E1395,19-11-2025,Graphic Design,Noida,Classroom,Referral,26.0,27900.0,0.0,27900.0,15.0,4.2
+E1396,05-10-2025,Video Editing,Noida,Weekend,Referral,,26600.0,6.9,24765.0,9.0,3.6
+E1397,22-03-2025,Graphic Design,Ghaziabad,Classroom,Walk-in,23.0,26800.0,19.9,21467.0,10.0,4.8
+E1398,31-10-2025,Data Analytics,Online,Online,Instagram,22.0,40900.0,11.3,36278.0,10.0,3.8
+E1399,13-10-2025,Python Programming,Faridabad,Classroom,YouTube,25.0,27300.0,2.3,26672.0,10.0,4.0
+E1400,21-11-2025,Web Design,Delhi,Classroom,Referral,22.0,33600.0,7.9,30946.0,13.0,4.2
+E1401,13-05-2025,Data Analytics,Noida,Classroom,Instagram,26.0,38800.0,14.4,33213.0,16.0,3.9
+E1402,27-10-2025,Graphic Design,Delhi,Classroom,Referral,29.0,28800.0,7.2,26726.0,20.0,4.1
+E1403,13-04-2025,Digital Marketing,Delhi,Classroom,Referral,28.0,34800.0,11.1,30937.0,17.0,4.9
+E1404,28-04-2025,Graphic Design,Delhi,Classroom,YouTube,22.0,26900.0,8.5,24614.0,16.0,4.2
+E1405,16-06-2025,Data Analytics,Delhi,Weekend,Referral,17.0,41700.0,6.1,39156.0,17.0,4.5
+E1406,30-04-2025,Python Programming,Online,Online,Referral,23.0,30300.0,28.8,21574.0,17.0,4.5
+E1407,03-01-2025,Video Editing,Ghaziabad,Classroom,Instagram,23.0,26600.0,8.4,24366.0,10.0,3.6
+E1408,25-08-2025,Web Design,Online,Online,Instagram,29.0,34300.0,10.3,30767.0,15.0,4.9
+E1409,27-05-2025,Video Editing,Ghaziabad,Classroom,Google,22.0,26400.0,5.6,24922.0,13.0,
+E1410,27-09-2025,UI/UX Design,Delhi,Classroom,Referral,23.0,41400.0,9.9,37301.0,11.0,4.6
+E1411,07-03-2025,UI/UX Design,Delhi,Fast Track,YouTube,27.0,39000.0,10.0,35100.0,10.0,3.7
+E1412,16-03-2025,Data Analytics,Noida,Fast Track,Referral,21.0,43200.0,11.9,38059.0,10.0,4.5
+E1413,24-08-2025,Digital Marketing,Delhi,Fast Track,Google,23.0,36200.0,8.7,33051.0,11.0,4.3
+E1414,19-08-2025,Digital Marketing,Noida,Classroom,Google,32.0,35300.0,0.8,35018.0,7.0,3.9
+E1415,15-06-2025,UI/UX Design,Faridabad,Weekend,YouTube,31.0,39800.0,10.7,35541.0,14.0,5.0
+E1416,18-07-2025,Video Editing,Delhi,Classroom,Google,27.0,25900.0,6.5,24216.0,12.0,4.4
+E1417,14-10-2025,Web Design,Delhi,Classroom,Referral,25.0,32200.0,6.6,30075.0,12.0,4.0
+E1418,18-10-2025,UI/UX Design,Noida,Classroom,Facebook,19.0,40600.0,0.6,40356.0,13.0,4.3
+E1419,23-10-2025,Web Design,Ghaziabad,Fast Track,YouTube,27.0,31300.0,5.1,29704.0,15.0,4.6
+E1420,24-11-2025,Python Programming,Gurugram,Fast Track,Referral,24.0,29100.0,4.4,27820.0,10.0,4.7
+E1421,15-04-2025,Video Editing,Ghaziabad,Classroom,YouTube,25.0,26800.0,7.8,24710.0,12.0,4.4
+E1422,21-09-2025,Graphic Design,Delhi,Classroom,Instagram,21.0,26100.0,0.7,25917.0,6.0,4.8
+E1423,03-04-2025,UI/UX Design,Delhi,Fast Track,Facebook,24.0,39000.0,8.3,35763.0,4.0,4.8
+E1424,14-10-2025,Graphic Design,Delhi,Fast Track,Referral,23.0,29700.0,8.6,27146.0,4.0,
+E1425,06-11-2025,Data Analytics,Delhi,Classroom,Google,25.0,37500.0,2.4,36600.0,18.0,3.9
+E1426,26-05-2025,Digital Marketing,Ghaziabad,Classroom,Walk-in,31.0,35000.0,4.9,33285.0,5.0,3.7
+E1427,16-06-2025,Digital Marketing,Online,Online,Google,26.0,37000.0,8.7,33781.0,14.0,4.2
+E1428,08-02-2025,UI/UX Design,Ghaziabad,Weekend,Facebook,17.0,37400.0,12.5,32725.0,18.0,4.8
+E1429,01-02-2025,Python Programming,Delhi,Classroom,Google,19.0,33100.0,0.0,33100.0,10.0,4.5
+E1430,07-03-2025,UI/UX Design,Delhi,Classroom,Walk-in,17.0,35900.0,6.3,33638.0,19.0,3.6
+E1431,16-01-2025,Graphic Design,Faridabad,Classroom,Google,20.0,29600.0,0.0,29600.0,19.0,4.0
+E1432,12-05-2025,Python Programming,Online,Online,Referral,27.0,31900.0,10.8,28455.0,16.0,4.6
+E1433,23-11-2025,Python Programming,Gurugram,Classroom,Instagram,26.0,31100.0,12.2,27306.0,21.0,3.8
+E1434,22-08-2025,Data Analytics,Delhi,Classroom,YouTube,21.0,41600.0,4.8,39603.0,14.0,4.1
+E1435,11-07-2025,Graphic Design,Delhi,Fast Track,Google,25.0,28400.0,8.7,25929.0,9.0,4.3
+E1436,29-08-2025,Digital Marketing,Gurugram,Classroom,Walk-in,20.0,34700.0,3.8,33381.0,14.0,3.2
+E1437,18-01-2025,Python Programming,Online,Online,Facebook,17.0,31000.0,22.7,23963.0,10.0,4.4
+E1438,05-08-2025,Python Programming,Delhi,Weekend,Google,17.0,28700.0,12.6,25084.0,7.0,4.2
+E1439,18-06-2025,Graphic Design,Delhi,Classroom,Referral,19.0,27700.0,13.6,23933.0,7.0,4.3
+E1440,07-02-2025,Python Programming,Delhi,Classroom,Google,31.0,31200.0,1.4,30763.0,21.0,3.7
+E1441,16-06-2025,Web Design,Delhi,Classroom,Walk-in,17.0,30600.0,2.5,29835.0,10.0,3.8
+E1442,08-08-2025,Graphic Design,Online,Online,YouTube,30.0,27600.0,18.4,22522.0,12.0,3.7
+E1443,24-05-2025,Video Editing,Gurugram,Weekend,Google,30.0,26200.0,7.0,24366.0,9.0,4.2
+E1444,01-11-2025,Graphic Design,Online,Online,YouTube,23.0,26500.0,11.7,23400.0,13.0,4.1
+E1445,10-11-2025,Digital Marketing,Delhi,Classroom,Instagram,24.0,37700.0,9.7,34043.0,11.0,4.2
+E1446,30-04-2025,Video Editing,Delhi,Fast Track,Instagram,21.0,26400.0,1.7,25951.0,10.0,5.0
+E1447,10-11-2025,UI/UX Design,Faridabad,Fast Track,Facebook,24.0,37600.0,11.9,33126.0,7.0,4.7
+E1448,22-03-2025,Python Programming,Ghaziabad,Classroom,Instagram,27.0,29900.0,8.1,27478.0,6.0,
+E1449,11-02-2025,Video Editing,Delhi,Weekend,Google,24.0,25200.0,10.4,22579.0,9.0,3.8
+E1450,03-08-2025,Digital Marketing,Delhi,Classroom,Instagram,29.0,35100.0,4.6,33485.0,13.0,
+E1451,20-02-2025,Python Programming,Gurugram,Fast Track,YouTube,30.0,30100.0,10.6,26909.0,20.0,3.9
+E1452,16-04-2025,Video Editing,Ghaziabad,Weekend,Facebook,25.0,25300.0,4.5,24162.0,16.0,4.8
+E1453,15-05-2025,UI/UX Design,Noida,Fast Track,Instagram,25.0,41500.0,12.8,36188.0,19.0,4.9
+E1454,15-08-2025,UI/UX Design,Delhi,Classroom,Instagram,23.0,38900.0,13.6,33610.0,14.0,3.8
+E1455,03-10-2025,Digital Marketing,Online,Online,Referral,25.0,37400.0,17.6,30818.0,12.0,3.9
+E1456,22-10-2025,Python Programming,Noida,Classroom,Walk-in,18.0,29900.0,10.6,26731.0,7.0,4.1
+E1457,25-07-2025,Digital Marketing,Ghaziabad,Classroom,Google,26.0,37200.0,11.2,33034.0,12.0,3.6
+E1458,15-11-2025,Video Editing,Noida,Classroom,Walk-in,25.0,25400.0,0.0,25400.0,4.0,3.7
+E1459,29-08-2025,Digital Marketing,Delhi,Classroom,Facebook,19.0,35300.0,12.2,30993.0,11.0,3.9
+E1460,16-10-2025,Digital Marketing,Delhi,Weekend,Instagram,34.0,34300.0,6.6,32036.0,19.0,4.6
+E1461,10-07-2025,Video Editing,Delhi,Classroom,Instagram,19.0,26600.0,8.5,24339.0,13.0,3.9
+E1462,08-02-2025,Digital Marketing,Delhi,Classroom,Facebook,19.0,37400.0,6.6,34932.0,17.0,4.0
+E1463,11-03-2025,Web Design,Delhi,Classroom,Instagram,25.0,34700.0,1.0,34353.0,11.0,3.9
+E1464,17-05-2025,Video Editing,Delhi,Fast Track,Instagram,17.0,27300.0,5.3,25853.0,7.0,3.5
+E1465,27-09-2025,Digital Marketing,Delhi,Classroom,YouTube,20.0,36400.0,11.3,32287.0,10.0,4.8
+E1466,17-05-2025,Video Editing,Delhi,Classroom,Instagram,17.0,25800.0,15.1,21904.0,10.0,2.9
+E1467,05-01-2025,Video Editing,Faridabad,Fast Track,Referral,19.0,26400.0,4.9,25106.0,17.0,3.8
+E1468,23-05-2025,Digital Marketing,Delhi,Weekend,Google,23.0,36000.0,3.5,34740.0,20.0,4.4
+E1469,19-08-2025,UI/UX Design,Delhi,Weekend,Referral,25.0,42300.0,15.3,35828.0,9.0,3.3
+E1470,23-11-2025,Graphic Design,Faridabad,Fast Track,Instagram,29.0,29100.0,3.6,28052.0,11.0,4.5
+E1471,06-03-2025,Digital Marketing,Noida,Classroom,Walk-in,28.0,34800.0,18.4,28397.0,12.0,4.6
+E1472,13-04-2025,Video Editing,Noida,Weekend,Instagram,30.0,25300.0,8.3,23200.0,11.0,3.7
+E1473,05-06-2025,Python Programming,Delhi,Weekend,YouTube,27.0,31600.0,3.6,30462.0,7.0,4.3
+E1474,11-06-2025,Python Programming,Noida,Weekend,Referral,21.0,30400.0,12.9,26478.0,12.0,
+E1475,18-11-2025,UI/UX Design,Delhi,Weekend,YouTube,29.0,39600.0,16.5,33066.0,14.0,4.3
+E1476,12-05-2025,UI/UX Design,Online,Online,Instagram,21.0,41900.0,5.8,39470.0,14.0,4.2
+E1477,27-06-2025,Python Programming,Faridabad,Classroom,Referral,21.0,29500.0,15.8,24839.0,7.0,4.1
+E1478,24-03-2025,Digital Marketing,Delhi,Weekend,Google,31.0,35600.0,6.6,33250.0,12.0,4.8
+E1479,19-01-2025,Graphic Design,Delhi,Weekend,Referral,28.0,27500.0,15.4,23265.0,5.0,4.3
+E1480,10-05-2025,Web Design,Online,Online,Referral,25.0,29500.0,11.1,26226.0,16.0,4.8
+E1481,22-05-2025,Web Design,Delhi,Classroom,Google,27.0,33100.0,0.1,33067.0,8.0,4.5
+E1482,26-02-2025,Digital Marketing,Gurugram,Classroom,Referral,,34300.0,10.5,30698.0,11.0,3.5
+E1483,06-08-2025,Data Analytics,Online,Online,YouTube,17.0,41000.0,17.6,33784.0,10.0,4.1
+E1484,20-04-2025,Digital Marketing,Faridabad,Weekend,Google,23.0,34900.0,18.5,28443.0,10.0,4.2
+E1485,19-01-2025,Digital Marketing,Online,Online,Instagram,18.0,37000.0,21.6,29008.0,8.0,3.3
+E1486,26-06-2025,Digital Marketing,Noida,Weekend,Walk-in,24.0,35900.0,11.5,31772.0,5.0,4.7
+E1487,25-03-2025,Python Programming,Online,Online,Instagram,20.0,30000.0,11.8,26460.0,19.0,4.1
+E1488,29-08-2025,Data Analytics,Noida,Classroom,Google,31.0,39200.0,5.4,37083.0,13.0,4.3
+E1489,07-01-2025,Data Analytics,Delhi,Classroom,Referral,26.0,41900.0,6.5,39176.0,13.0,3.7
+E1490,11-09-2025,Digital Marketing,Noida,Weekend,Instagram,20.0,33900.0,3.8,32612.0,21.0,4.2
+E1491,28-06-2025,Web Design,Delhi,Classroom,YouTube,24.0,32400.0,6.6,30262.0,12.0,4.3
+E1492,30-08-2025,Data Analytics,Faridabad,Classroom,Referral,18.0,42600.0,0.0,42600.0,14.0,4.0
+E1493,06-05-2025,Digital Marketing,Faridabad,Fast Track,Walk-in,24.0,36000.0,8.9,32796.0,12.0,4.1
+E1494,19-10-2025,UI/UX Design,Delhi,Weekend,Instagram,26.0,43300.0,7.9,39879.0,17.0,3.1
+E1495,16-06-2025,Graphic Design,Delhi,Classroom,YouTube,,28600.0,20.8,22651.0,14.0,4.7
+E1496,26-11-2025,Video Editing,Delhi,Fast Track,Walk-in,17.0,26600.0,11.8,23461.0,13.0,
+E1497,08-04-2025,Web Design,Noida,Classroom,Google,22.0,32200.0,5.6,30397.0,11.0,3.0
+E1498,10-10-2025,Digital Marketing,Online,Online,Referral,26.0,35700.0,15.8,30059.0,13.0,3.6
+E1499,05-08-2025,Graphic Design,Online,Online,YouTube,25.0,29100.0,6.9,27092.0,17.0,3.7
+E1500,02-11-2025,Digital Marketing,Online,Online,Referral,30.0,37600.0,10.0,33840.0,4.0,4.4
+E1501,27-02-2025,Video Editing,Ghaziabad,Classroom,Facebook,17.0,24600.0,0.0,24600.0,12.0,3.7
+E1502,19-06-2025,Video Editing,Ghaziabad,Weekend,Google,26.0,27100.0,15.2,22981.0,10.0,4.2
+E1503,27-10-2025,Digital Marketing,Delhi,Classroom,Referral,,36700.0,11.0,32663.0,11.0,3.6
+E1504,22-03-2025,Video Editing,Delhi,Classroom,Referral,25.0,27000.0,2.1,26433.0,4.0,5.0
+E1505,13-11-2025,Digital Marketing,Delhi,Weekend,Google,26.0,36700.0,7.7,33874.0,15.0,4.4
+E1506,16-11-2025,Digital Marketing,Faridabad,Classroom,Walk-in,27.0,34200.0,12.7,29857.0,9.0,5.0
+E1507,12-06-2025,Python Programming,Delhi,Classroom,Instagram,21.0,28600.0,10.5,25597.0,11.0,3.6
+E1508,29-08-2025,Web Design,Delhi,Classroom,Referral,25.0,34300.0,9.9,30904.0,10.0,4.4
+E1509,03-06-2025,Web Design,Delhi,Weekend,Walk-in,18.0,32300.0,3.7,31105.0,5.0,3.7
+E1510,05-08-2025,UI/UX Design,Delhi,Classroom,Walk-in,17.0,37700.0,4.8,35890.0,10.0,4.4
+E1511,11-10-2025,Video Editing,Ghaziabad,Classroom,Google,26.0,26400.0,8.5,24156.0,5.0,4.4
+E1512,02-09-2025,Graphic Design,Delhi,Classroom,Google,23.0,27600.0,12.6,24122.0,8.0,3.3
+E1513,06-04-2025,UI/UX Design,Delhi,Classroom,Walk-in,17.0,37100.0,3.9,35653.0,11.0,3.6
+E1514,11-07-2025,Video Editing,Online,Online,Referral,19.0,23600.0,7.4,21854.0,12.0,3.5
+E1515,23-09-2025,Digital Marketing,Online,Online,Google,24.0,33700.0,18.7,27398.0,12.0,3.2
+E1516,11-07-2025,Graphic Design,Gurugram,Weekend,Google,31.0,28300.0,3.3,27366.0,12.0,3.8
+E1517,05-04-2025,UI/UX Design,Noida,Weekend,Instagram,29.0,39900.0,13.4,34553.0,21.0,3.6
+E1518,06-09-2025,Web Design,Delhi,Weekend,Google,28.0,31700.0,9.2,28784.0,14.0,3.4
+E1519,26-08-2025,UI/UX Design,Online,Online,YouTube,17.0,40500.0,17.4,33453.0,7.0,4.1
+E1520,29-07-2025,Digital Marketing,Faridabad,Classroom,Google,23.0,36900.0,16.7,30738.0,10.0,4.3
+E1521,21-04-2025,Python Programming,Noida,Classroom,Facebook,26.0,27500.0,11.4,24365.0,10.0,3.4
+E1522,05-07-2025,Web Design,Delhi,Classroom,Referral,26.0,31600.0,11.9,27840.0,11.0,3.8
+E1523,18-07-2025,Digital Marketing,Delhi,Classroom,Referral,26.0,34800.0,3.4,33617.0,10.0,4.2
+E1524,12-03-2025,Python Programming,Delhi,Fast Track,Referral,23.0,28500.0,4.5,27218.0,9.0,4.0
+E1525,02-11-2025,Python Programming,Delhi,Weekend,Referral,32.0,29300.0,11.2,26018.0,19.0,3.7
+E1526,16-07-2025,Web Design,Delhi,Classroom,Google,31.0,31800.0,15.7,26807.0,12.0,4.4
+E1527,18-01-2025,Data Analytics,Delhi,Classroom,Instagram,23.0,41600.0,15.0,35360.0,11.0,4.5
+E1528,31-03-2025,Web Design,Noida,Weekend,Google,19.0,30100.0,19.6,24200.0,11.0,4.3
+E1529,24-09-2025,Web Design,Delhi,Classroom,Google,34.0,31400.0,9.6,28386.0,11.0,4.0
+E1530,17-08-2025,Web Design,Delhi,Classroom,Facebook,21.0,34600.0,9.0,31486.0,18.0,5.0
+E1531,28-06-2025,Graphic Design,Delhi,Fast Track,YouTube,30.0,26800.0,13.0,23316.0,14.0,4.9
+E1532,13-06-2025,Digital Marketing,Delhi,Fast Track,Walk-in,33.0,33600.0,8.1,30878.0,17.0,3.9
+E1533,06-05-2025,Video Editing,Gurugram,Fast Track,Google,19.0,26300.0,7.7,24275.0,4.0,4.0
+E1534,07-11-2025,UI/UX Design,Noida,Weekend,Referral,25.0,41000.0,2.8,39852.0,13.0,4.8
+E1535,26-04-2025,Graphic Design,Delhi,Classroom,Referral,22.0,28500.0,13.0,24795.0,16.0,3.7
+E1536,02-10-2025,Graphic Design,Faridabad,Classroom,Instagram,26.0,26700.0,2.6,26006.0,20.0,4.4
+E1537,23-01-2025,Web Design,Noida,Weekend,Instagram,25.0,33300.0,10.6,29770.0,12.0,4.1
+E1538,26-06-2025,Video Editing,Noida,Classroom,Walk-in,33.0,25200.0,0.9,24973.0,5.0,3.8
+E1539,27-03-2025,Digital Marketing,Ghaziabad,Weekend,Google,27.0,34400.0,13.5,29756.0,14.0,3.9
+E1540,20-05-2025,Data Analytics,Ghaziabad,Classroom,Instagram,24.0,41000.0,2.9,39811.0,10.0,3.4
+E1541,25-07-2025,UI/UX Design,Online,Online,Google,29.0,39800.0,17.2,32954.0,5.0,3.7
+E1542,23-01-2025,Python Programming,Faridabad,Weekend,Instagram,22.0,30900.0,0.1,30869.0,10.0,3.2
+E1543,02-02-2025,Video Editing,Ghaziabad,Classroom,Referral,,26600.0,5.8,25057.0,16.0,5.0
+E1544,11-07-2025,Video Editing,Ghaziabad,Weekend,Instagram,35.0,26000.0,13.9,22386.0,17.0,4.8
+E1545,09-08-2025,Web Design,Delhi,Weekend,YouTube,20.0,33200.0,4.0,31872.0,15.0,4.8
+E1546,21-01-2025,Web Design,Ghaziabad,Weekend,YouTube,21.0,32100.0,8.3,29436.0,8.0,4.3
+E1547,14-11-2025,Digital Marketing,Delhi,Weekend,Walk-in,24.0,37300.0,5.6,35211.0,22.0,
+E1548,25-05-2025,Digital Marketing,Delhi,Weekend,Walk-in,18.0,34000.0,0.0,34000.0,7.0,4.8
+E1549,20-11-2025,Graphic Design,Delhi,Weekend,Instagram,17.0,26200.0,9.5,23711.0,12.0,4.6
+E1550,14-02-2025,Digital Marketing,Delhi,Fast Track,Google,29.0,37100.0,10.2,33316.0,6.0,
+E1551,21-10-2025,Python Programming,Delhi,Fast Track,Walk-in,20.0,28300.0,2.5,27592.0,17.0,3.7
+E1552,01-08-2025,Graphic Design,Gurugram,Classroom,Google,21.0,27700.0,10.9,24681.0,14.0,4.3
+E1553,24-09-2025,Graphic Design,Ghaziabad,Classroom,Referral,22.0,27900.0,4.0,26784.0,16.0,3.9
+E1554,24-09-2025,Graphic Design,Faridabad,Classroom,Referral,19.0,27500.0,3.0,26675.0,13.0,3.6
+E1555,28-02-2025,Web Design,Delhi,Classroom,Google,18.0,31400.0,8.0,28888.0,12.0,3.5
+E1556,25-02-2025,Data Analytics,Gurugram,Classroom,Google,25.0,44300.0,4.6,42262.0,13.0,4.4
+E1557,17-11-2025,Graphic Design,Faridabad,Fast Track,Referral,36.0,25200.0,19.5,20286.0,5.0,4.5
+E1558,23-05-2025,Graphic Design,Delhi,Classroom,YouTube,27.0,29000.0,0.2,28942.0,16.0,3.5
+E1559,08-03-2025,Graphic Design,Delhi,Classroom,Instagram,27.0,30600.0,11.7,27020.0,16.0,4.9
+E1560,28-07-2025,Digital Marketing,Delhi,Weekend,Referral,17.0,36000.0,12.9,31356.0,11.0,4.8
+E1561,14-10-2025,Graphic Design,Noida,Classroom,Referral,24.0,28000.0,0.0,28000.0,12.0,4.0
+E1562,01-04-2025,Digital Marketing,Delhi,Classroom,Referral,18.0,37000.0,0.0,37000.0,13.0,4.0
+E1563,17-10-2025,Graphic Design,Noida,Fast Track,Instagram,28.0,30000.0,10.8,26760.0,18.0,4.0
+E1564,22-01-2025,Web Design,Delhi,Weekend,Referral,23.0,30500.0,5.6,28792.0,14.0,4.6
+E1565,25-07-2025,Video Editing,Gurugram,Classroom,Referral,24.0,26100.0,9.9,23516.0,12.0,3.9
+E1566,04-05-2025,Graphic Design,Noida,Classroom,Walk-in,23.0,27800.0,13.7,23991.0,10.0,3.5
+E1567,22-06-2025,Python Programming,Ghaziabad,Classroom,Referral,21.0,30700.0,6.1,28827.0,6.0,4.3
+E1568,19-07-2025,Digital Marketing,Delhi,Fast Track,Referral,,36200.0,2.7,35223.0,10.0,3.1
+E1569,08-03-2025,Digital Marketing,Ghaziabad,Weekend,Google,27.0,36900.0,0.0,36900.0,12.0,4.3
+E1570,17-01-2025,Video Editing,Ghaziabad,Classroom,Google,17.0,25600.0,9.0,23296.0,11.0,4.7
+E1571,21-06-2025,Graphic Design,Ghaziabad,Weekend,Walk-in,18.0,28100.0,3.4,27145.0,12.0,4.3
+E1572,11-11-2025,Data Analytics,Delhi,Classroom,Google,22.0,40900.0,9.6,36974.0,15.0,4.5
+E1573,06-04-2025,Data Analytics,Online,Online,Instagram,20.0,40900.0,14.2,35092.0,14.0,4.3
+E1574,04-07-2025,UI/UX Design,Gurugram,Classroom,YouTube,25.0,39800.0,1.1,39362.0,13.0,4.5
+E1575,11-02-2025,Graphic Design,Delhi,Classroom,Google,29.0,27800.0,16.6,23185.0,15.0,4.1
+E1576,24-04-2025,UI/UX Design,Noida,Classroom,Referral,25.0,38100.0,13.4,32995.0,13.0,3.6
+E1577,12-02-2025,Python Programming,Noida,Classroom,Google,25.0,31900.0,12.2,28008.0,12.0,3.9
+E1578,07-02-2025,Video Editing,Noida,Fast Track,Referral,24.0,25900.0,2.1,25356.0,14.0,4.1
+E1579,22-09-2025,Web Design,Delhi,Fast Track,Walk-in,28.0,30200.0,6.0,28388.0,5.0,4.7
+E1580,26-10-2025,Data Analytics,Delhi,Weekend,Walk-in,17.0,43900.0,5.3,41573.0,17.0,4.9
+E1581,01-11-2025,Data Analytics,Delhi,Weekend,Walk-in,26.0,40700.0,5.9,38299.0,7.0,4.3
+E1582,29-08-2025,Graphic Design,Faridabad,Classroom,Instagram,19.0,28600.0,2.4,27914.0,16.0,3.8
+E1583,16-02-2025,Web Design,Noida,Classroom,Referral,18.0,32000.0,10.2,28736.0,12.0,3.7
+E1584,02-11-2025,Graphic Design,Delhi,Fast Track,Google,24.0,28300.0,9.1,25725.0,17.0,4.0
+E1585,05-01-2025,Video Editing,Noida,Fast Track,Google,22.0,26200.0,9.8,23632.0,12.0,4.8
+E1586,31-03-2025,Data Analytics,Delhi,Classroom,Walk-in,27.0,41000.0,5.5,38745.0,8.0,4.3
+E1587,28-03-2025,Data Analytics,Delhi,Weekend,Google,29.0,42100.0,14.5,35996.0,16.0,4.0
+E1588,03-09-2025,Python Programming,Online,Online,YouTube,17.0,32400.0,13.9,27896.0,13.0,3.7
+E1589,14-02-2025,UI/UX Design,Delhi,Fast Track,Google,23.0,36400.0,0.0,36400.0,13.0,4.6
+E1590,16-11-2025,UI/UX Design,Noida,Classroom,Walk-in,33.0,40100.0,4.8,38175.0,13.0,4.3
+E1591,04-03-2025,Python Programming,Delhi,Weekend,Instagram,28.0,30500.0,7.7,28152.0,16.0,4.1
+E1592,12-10-2025,Data Analytics,Delhi,Classroom,Referral,31.0,40200.0,12.8,35054.0,15.0,4.1
+E1593,12-07-2025,Python Programming,Online,Online,Walk-in,24.0,28400.0,11.5,25134.0,13.0,4.9
+E1594,24-03-2025,Web Design,Online,Online,Google,17.0,34800.0,11.7,30728.0,6.0,4.0
+E1595,20-05-2025,Digital Marketing,Delhi,Classroom,Walk-in,18.0,35500.0,4.7,33832.0,11.0,5.0
+E1596,07-02-2025,Graphic Design,Delhi,Classroom,Walk-in,27.0,30300.0,11.3,26876.0,13.0,4.7
+E1597,22-05-2025,UI/UX Design,Delhi,Weekend,Referral,28.0,40900.0,5.8,38528.0,19.0,4.1
+E1598,17-08-2025,UI/UX Design,Delhi,Weekend,Referral,20.0,40100.0,5.0,38095.0,14.0,4.6
+E1599,09-03-2025,Digital Marketing,Ghaziabad,Weekend,Instagram,22.0,36700.0,4.3,35122.0,12.0,4.1
+E1600,14-11-2025,Video Editing,Faridabad,Classroom,Facebook,25.0,26700.0,10.8,23816.0,17.0,3.7
+E1601,08-08-2025,Video Editing,Ghaziabad,Classroom,Instagram,17.0,27200.0,5.3,25758.0,12.0,4.0
+E1602,02-05-2025,Web Design,Ghaziabad,Classroom,Google,22.0,32600.0,0.0,32600.0,12.0,
+E1603,06-04-2025,Graphic Design,Delhi,Fast Track,Referral,32.0,28200.0,11.1,25070.0,13.0,4.3
+E1604,14-09-2025,Graphic Design,Delhi,Classroom,YouTube,35.0,28200.0,4.5,26931.0,6.0,4.1
+E1605,12-05-2025,Graphic Design,Noida,Classroom,YouTube,23.0,29500.0,9.8,26609.0,16.0,4.4
+E1606,07-11-2025,Web Design,Ghaziabad,Classroom,Referral,33.0,33000.0,9.9,29733.0,14.0,
+E1607,02-06-2025,Digital Marketing,Delhi,Fast Track,Instagram,21.0,34600.0,14.0,29756.0,11.0,2.5
+E1608,20-08-2025,Data Analytics,Noida,Fast Track,Walk-in,20.0,40900.0,13.2,35501.0,8.0,4.2
+E1609,26-10-2025,Web Design,Online,Online,Referral,17.0,32400.0,10.1,29128.0,13.0,3.2
+E1610,10-11-2025,Data Analytics,Delhi,Classroom,Walk-in,28.0,41000.0,7.2,38048.0,18.0,4.2
+E1611,23-03-2025,UI/UX Design,Delhi,Classroom,Walk-in,22.0,39400.0,1.5,38809.0,10.0,3.7
+E1612,23-05-2025,Video Editing,Delhi,Fast Track,Referral,35.0,25000.0,16.4,20900.0,8.0,4.1
+E1613,26-08-2025,Digital Marketing,Online,Online,Facebook,25.0,35600.0,15.2,30189.0,14.0,4.7
+E1614,16-05-2025,Graphic Design,Delhi,Fast Track,Referral,25.0,28500.0,15.0,24225.0,6.0,3.2
+E1615,13-04-2025,Video Editing,Delhi,Classroom,Facebook,17.0,27000.0,6.4,25272.0,4.0,4.2
+E1616,24-07-2025,Web Design,Delhi,Classroom,Referral,31.0,32000.0,0.0,32000.0,10.0,4.1
+E1617,23-10-2025,Graphic Design,Gurugram,Classroom,Google,22.0,30300.0,15.7,25543.0,9.0,3.1
+E1618,03-06-2025,Video Editing,Delhi,Fast Track,Referral,23.0,25900.0,8.5,23698.0,11.0,4.4
+E1619,11-05-2025,UI/UX Design,Faridabad,Fast Track,Walk-in,17.0,45100.0,8.7,41176.0,10.0,4.1
+E1620,09-09-2025,Web Design,Delhi,Classroom,Instagram,28.0,33300.0,8.3,30536.0,14.0,3.8
+E1621,16-06-2025,Web Design,Ghaziabad,Fast Track,Google,29.0,32600.0,11.2,28949.0,11.0,3.7
+E1622,13-04-2025,Data Analytics,Delhi,Classroom,Instagram,21.0,41200.0,10.7,36792.0,10.0,5.0
+E1623,17-10-2025,Web Design,Online,Online,Walk-in,24.0,28400.0,5.0,26980.0,10.0,3.9
+E1624,21-07-2025,UI/UX Design,Delhi,Classroom,Google,26.0,39800.0,13.4,34467.0,15.0,3.1
+E1625,11-08-2025,Graphic Design,Ghaziabad,Classroom,Google,29.0,28200.0,5.4,26677.0,16.0,3.7
+E1626,26-09-2025,Video Editing,Faridabad,Classroom,YouTube,24.0,28000.0,5.7,26404.0,16.0,3.9
+E1627,01-02-2025,Graphic Design,Delhi,Classroom,Facebook,32.0,26500.0,16.6,22101.0,15.0,3.8
+E1628,08-10-2025,Digital Marketing,Delhi,Classroom,YouTube,23.0,38700.0,12.6,33824.0,4.0,4.0
+E1629,15-02-2025,Graphic Design,Gurugram,Classroom,Walk-in,21.0,27700.0,6.3,25955.0,8.0,3.6
+E1630,04-01-2025,Python Programming,Noida,Classroom,Walk-in,21.0,30900.0,0.0,30900.0,11.0,4.5
+E1631,23-11-2025,Video Editing,Noida,Weekend,Referral,17.0,23400.0,8.8,21341.0,13.0,3.9
+E1632,02-04-2025,Graphic Design,Faridabad,Classroom,Referral,20.0,28200.0,10.7,25183.0,6.0,3.4
+E1633,10-01-2025,Web Design,Noida,Classroom,Walk-in,29.0,31600.0,7.6,29198.0,18.0,3.7
+E1634,20-08-2025,Video Editing,Noida,Weekend,Instagram,25.0,26700.0,1.8,26219.0,13.0,4.0
+E1635,10-04-2025,Python Programming,Noida,Classroom,Google,20.0,30100.0,4.0,28896.0,10.0,4.6
+E1636,18-05-2025,Web Design,Noida,Classroom,Referral,25.0,30500.0,1.7,29982.0,13.0,4.4
+E1637,13-11-2025,Python Programming,Delhi,Classroom,Referral,17.0,31100.0,9.1,28270.0,11.0,3.9
+E1638,08-07-2025,Digital Marketing,Delhi,Classroom,Facebook,22.0,37000.0,12.1,32523.0,9.0,4.1
+E1639,05-01-2025,Video Editing,Delhi,Fast Track,Instagram,26.0,26600.0,13.1,23115.0,14.0,4.2
+E1640,12-08-2025,Web Design,Delhi,Weekend,Instagram,,33300.0,4.3,31868.0,10.0,5.0
+E1641,23-02-2025,Video Editing,Delhi,Classroom,Google,20.0,27100.0,9.2,24607.0,7.0,3.8
+E1642,17-04-2025,Python Programming,Faridabad,Weekend,Google,28.0,30000.0,10.8,26760.0,10.0,4.3
+E1643,12-03-2025,Video Editing,Delhi,Classroom,Google,33.0,24600.0,5.4,23272.0,12.0,4.5
+E1644,29-10-2025,Digital Marketing,Delhi,Weekend,Referral,22.0,34000.0,7.3,31518.0,8.0,3.6
+E1645,29-01-2025,UI/UX Design,Noida,Classroom,Facebook,27.0,42200.0,18.6,34351.0,17.0,4.1
+E1646,28-06-2025,UI/UX Design,Delhi,Classroom,Google,17.0,41100.0,9.0,37401.0,8.0,4.2
+E1647,05-06-2025,Digital Marketing,Delhi,Weekend,Google,17.0,36100.0,12.4,31624.0,19.0,3.8
+E1648,02-07-2025,Graphic Design,Delhi,Weekend,Referral,,27500.0,5.8,25905.0,16.0,4.4
+E1649,15-07-2025,Data Analytics,Noida,Weekend,Instagram,24.0,42100.0,8.2,38648.0,8.0,4.6
+E1650,03-02-2025,UI/UX Design,Ghaziabad,Classroom,Google,25.0,40000.0,0.0,40000.0,13.0,4.7
+E1651,16-04-2025,Web Design,Online,Online,YouTube,21.0,31600.0,12.9,27524.0,17.0,4.0
+E1652,07-07-2025,UI/UX Design,Online,Online,Google,22.0,38900.0,19.0,31509.0,11.0,4.1
+E1653,05-02-2025,Web Design,Noida,Weekend,Instagram,28.0,34800.0,18.5,28362.0,7.0,5.0
+E1654,25-09-2025,Digital Marketing,Noida,Fast Track,Walk-in,,36300.0,14.0,31218.0,13.0,3.5
+E1655,25-09-2025,Video Editing,Delhi,Classroom,Walk-in,23.0,25400.0,11.4,22504.0,20.0,4.2
+E1656,24-06-2025,Digital Marketing,Delhi,Fast Track,Facebook,17.0,34100.0,8.3,31270.0,6.0,4.5
+E1657,23-09-2025,Web Design,Online,Online,Referral,30.0,31100.0,10.0,27990.0,14.0,4.2
+E1658,22-05-2025,Web Design,Delhi,Weekend,Google,27.0,32900.0,7.2,30531.0,12.0,4.4
+E1659,05-07-2025,Graphic Design,Delhi,Classroom,Google,27.0,28800.0,11.1,25603.0,12.0,4.2
+E1660,03-06-2025,Web Design,Ghaziabad,Classroom,Referral,25.0,31700.0,4.1,30400.0,11.0,4.5
+E1661,15-02-2025,Web Design,Gurugram,Classroom,Referral,35.0,32100.0,12.7,28023.0,11.0,4.7
+E1662,27-02-2025,Graphic Design,Delhi,Weekend,Google,24.0,27700.0,3.1,26841.0,16.0,4.0
+E1663,28-06-2025,Graphic Design,Online,Online,Google,26.0,26800.0,5.0,25460.0,15.0,4.2
+E1664,26-01-2025,Digital Marketing,Delhi,Classroom,Instagram,17.0,37900.0,2.9,36801.0,8.0,4.1
+E1665,27-07-2025,Web Design,Gurugram,Weekend,Google,21.0,32500.0,0.0,32500.0,19.0,4.0
+E1666,17-04-2025,UI/UX Design,Delhi,Weekend,Instagram,,44000.0,1.1,43516.0,7.0,4.2
+E1667,22-05-2025,Data Analytics,Online,Online,Instagram,24.0,40700.0,18.7,33089.0,15.0,3.4
+E1668,24-10-2025,Web Design,Delhi,Fast Track,Walk-in,25.0,31800.0,7.0,29574.0,13.0,4.5
+E1669,13-10-2025,Python Programming,Delhi,Classroom,Instagram,,31100.0,9.1,28270.0,17.0,4.9
+E1670,04-06-2025,Digital Marketing,Online,Online,YouTube,32.0,35600.0,18.8,28907.0,14.0,4.8
+E1671,09-05-2025,Graphic Design,Online,Online,Instagram,18.0,26400.0,19.3,21305.0,17.0,4.6
+E1672,26-09-2025,Graphic Design,Online,Online,Google,21.0,26900.0,10.5,24076.0,12.0,3.6
+E1673,18-06-2025,Data Analytics,Faridabad,Classroom,YouTube,25.0,42200.0,14.6,36039.0,16.0,4.8
+E1674,01-09-2025,Digital Marketing,Delhi,Classroom,Referral,17.0,36500.0,9.9,32886.0,14.0,3.7
+E1675,07-02-2025,Video Editing,Delhi,Classroom,YouTube,27.0,25900.0,8.0,23828.0,21.0,4.1
+E1676,23-08-2025,Graphic Design,Noida,Weekend,Google,27.0,29100.0,10.2,26132.0,10.0,5.0
+E1677,05-07-2025,Python Programming,Delhi,Classroom,Facebook,22.0,31200.0,0.9,30919.0,17.0,3.6
+E1678,11-03-2025,Video Editing,Online,Online,Referral,33.0,26300.0,9.1,23907.0,14.0,4.5
+E1679,10-09-2025,Video Editing,Delhi,Weekend,Instagram,24.0,26000.0,7.5,24050.0,13.0,4.2
+E1680,27-06-2025,Graphic Design,Delhi,Weekend,Google,25.0,27700.0,11.0,24653.0,10.0,4.0
+E1681,30-08-2025,Python Programming,Delhi,Classroom,Google,19.0,30700.0,6.1,28827.0,14.0,3.7
+E1682,01-10-2025,Digital Marketing,Delhi,Classroom,Google,17.0,37300.0,7.4,34540.0,6.0,4.3
+E1683,26-03-2025,Video Editing,Noida,Fast Track,Google,21.0,26100.0,12.8,22759.0,7.0,3.8
+E1684,25-09-2025,Graphic Design,Delhi,Fast Track,Instagram,22.0,28500.0,15.1,24196.0,15.0,4.6
+E1685,24-11-2025,Web Design,Online,Online,Referral,21.0,31600.0,16.8,26291.0,6.0,4.6
+E1686,20-06-2025,Video Editing,Ghaziabad,Fast Track,Instagram,28.0,24500.0,14.3,20996.0,18.0,3.3
+E1687,26-08-2025,Digital Marketing,Delhi,Weekend,Google,17.0,34600.0,6.0,32524.0,11.0,3.9
+E1688,12-09-2025,Digital Marketing,Online,Online,Google,18.0,37100.0,11.5,32834.0,13.0,3.9
+E1689,20-05-2025,Data Analytics,Faridabad,Classroom,Google,17.0,42800.0,9.6,38691.0,13.0,3.5
+E1690,23-09-2025,Web Design,Delhi,Classroom,Google,30.0,34000.0,6.5,31790.0,14.0,3.6
+E1691,17-05-2025,Graphic Design,Online,Online,Google,21.0,28100.0,10.5,25150.0,11.0,4.1
+E1692,20-10-2025,Digital Marketing,Online,Online,Referral,21.0,37200.0,21.3,29276.0,11.0,3.9
+E1693,15-09-2025,Graphic Design,Gurugram,Classroom,Google,18.0,29500.0,7.0,27435.0,12.0,3.3
+E1694,27-06-2025,Graphic Design,Delhi,Classroom,YouTube,28.0,29100.0,3.2,28169.0,16.0,3.9
+E1695,27-02-2025,Python Programming,Online,Online,Facebook,22.0,29300.0,15.4,24788.0,17.0,
+E1696,01-10-2025,Data Analytics,Online,Online,Referral,25.0,41700.0,22.2,32443.0,17.0,3.4
+E1697,31-07-2025,Python Programming,Delhi,Classroom,Google,17.0,30200.0,8.4,27663.0,14.0,3.6
+E1698,08-07-2025,UI/UX Design,Delhi,Weekend,Google,30.0,38400.0,14.2,32947.0,11.0,4.8
+E1699,26-08-2025,Web Design,Online,Online,Instagram,26.0,32600.0,10.8,29079.0,6.0,4.7
+E1700,25-11-2025,Python Programming,Ghaziabad,Weekend,YouTube,27.0,31200.0,5.5,29484.0,15.0,3.3
+E1701,20-06-2025,Video Editing,Delhi,Weekend,Facebook,30.0,25500.0,4.6,24327.0,16.0,3.5
+E1702,08-05-2025,Python Programming,Gurugram,Weekend,Walk-in,23.0,32400.0,7.3,30035.0,11.0,4.3
+E1703,16-10-2025,Video Editing,Delhi,Classroom,YouTube,23.0,25700.0,17.2,21280.0,16.0,3.4
+E1704,03-08-2025,Python Programming,Online,Online,Google,27.0,29800.0,7.2,27654.0,17.0,4.0
+E1705,04-06-2025,Graphic Design,Delhi,Weekend,Instagram,26.0,27700.0,16.2,23213.0,13.0,3.8
+E1706,02-03-2025,Python Programming,Delhi,Fast Track,Instagram,23.0,29200.0,3.0,28324.0,17.0,4.4
+E1707,03-06-2025,Digital Marketing,Delhi,Classroom,Google,24.0,36600.0,6.8,34111.0,14.0,2.8
+E1708,06-11-2025,Graphic Design,Delhi,Classroom,Referral,21.0,28000.0,12.2,24584.0,5.0,3.0
+E1709,04-04-2025,Python Programming,Online,Online,Referral,27.0,32000.0,16.2,26816.0,10.0,3.4
+E1710,13-11-2025,Video Editing,Delhi,Fast Track,Facebook,28.0,26600.0,9.4,24100.0,11.0,4.6
+E1711,31-10-2025,Graphic Design,Noida,Weekend,Google,24.0,28600.0,0.0,28600.0,14.0,4.1
+E1712,07-10-2025,Python Programming,Online,Online,Google,33.0,29700.0,14.8,25304.0,9.0,3.2
+E1713,15-04-2025,UI/UX Design,Delhi,Classroom,Google,17.0,37700.0,2.9,36607.0,11.0,4.4
+E1714,20-09-2025,Digital Marketing,Delhi,Fast Track,Google,23.0,35900.0,20.8,28433.0,8.0,4.3
+E1715,18-08-2025,Web Design,Faridabad,Classroom,Instagram,32.0,30900.0,6.9,28768.0,12.0,4.0
+E1716,24-10-2025,Digital Marketing,Delhi,Classroom,Instagram,22.0,37400.0,8.9,34071.0,13.0,3.9
+E1717,16-05-2025,Python Programming,Online,Online,Facebook,17.0,30000.0,7.3,27810.0,16.0,4.3
+E1718,24-07-2025,UI/UX Design,Faridabad,Classroom,Instagram,31.0,42700.0,5.6,40309.0,15.0,4.7
+E1719,05-11-2025,Python Programming,Delhi,Weekend,Instagram,26.0,30900.0,1.5,30436.0,13.0,4.2
+E1456,22-10-2025,Python Programming,Noida,Classroom,Walk-in,18.0,29900.0,10.6,26731.0,7.0,4.1
+E1494,19-10-2025,UI/UX Design,Delhi,Weekend,Instagram,26.0,43300.0,7.9,39879.0,17.0,3.1
+E1129,18-08-2025,Web Design,Online,Online,Walk-in,27.0,30600.0,12.6,26744.0,12.0,4.3
+E1108,13-06-2025,Digital Marketing,Noida,Fast Track,Google,24.0,35400.0,9.6,32002.0,15.0,4.3
+E1647,05-06-2025,Digital Marketing,Delhi,Weekend,Google,17.0,36100.0,12.4,31624.0,19.0,3.8
+E1682,01-10-2025,Digital Marketing,Delhi,Classroom,Google,17.0,37300.0,7.4,34540.0,6.0,4.3

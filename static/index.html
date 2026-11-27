@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSV Auto-Analyzer | ADMEC</title>
+<meta name="description" content="Upload a CSV or Excel file and get charts, statistics and plain-language insights in seconds. Files are processed in memory and never stored.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#161a3d; --muted:#5b6088; --paper:#fff; --wash:#eff2fb; --line:#dfe3f3;
+    --cobalt:#2a3bd9; --cobalt-dark:#1c29a8; --marigold:#ffb81f;
+    --good:#1b7a52; --warn:#b3261e; --info:#4a4f78;
+    --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; --display: Sora, Inter, system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.55 var(--body); color:var(--ink); background:var(--paper); }
+  main { max-width: 1040px; margin: 0 auto; padding: 0 16px 72px; }
+  a { color: var(--cobalt); }
+  :focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+
+  /* hero */
+  .hero { background: var(--cobalt); color: #fff; padding: 44px 0 56px; margin: 0 calc(50% - 50vw); padding-left: calc(50vw - 50% + 16px); padding-right: calc(50vw - 50% + 16px); }
+  .hero-in { max-width: 1040px; margin: 0 auto; }
+  .eyebrow { font: 600 13px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--marigold); margin: 0 0 10px; }
+  h1 { font: 700 clamp(30px, 5.5vw, 48px)/1.1 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
+  .lede { margin: 0; max-width: 56ch; font-size: 19px; color: #e4e8ff; }
+
+  /* upload */
+  .drop { margin-top: -30px; background: var(--paper); border: 2px dashed #b8c0ec; border-radius: 18px; padding: 28px 20px; text-align: center; box-shadow: 0 10px 30px rgba(22,26,61,.10); transition: border-color .15s, background .15s; }
+  .drop.over { border-color: var(--cobalt); background: var(--wash); }
+  .drop h2 { margin: 0 0 4px; font: 700 22px var(--display); }
+  .drop p { margin: 0 0 16px; color: var(--muted); }
+  .btn { display: inline-block; background: var(--cobalt); color: #fff; border: 0; padding: 12px 24px; border-radius: 12px; font: 600 16px var(--body); cursor: pointer; text-decoration: none; }
+  .btn:hover { background: var(--cobalt-dark); }
+  .btn.ghost { background: var(--paper); color: var(--cobalt); border: 1.5px solid var(--cobalt); }
+  .btn.ghost:hover { background: var(--wash); }
+  .btn:disabled { opacity: .6; cursor: wait; }
+  .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .privacy { margin: 14px 0 0 !important; font-size: 14px; }
+  .err { margin: 14px 0 0; padding: 12px 16px; background: #fdecea; color: var(--warn); border-radius: 10px; text-align: left; }
+
+  /* tips */
+  details.tips { margin-top: 20px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--paper); }
+  details.tips > summary { cursor: pointer; padding: 14px 18px; font-weight: 600; list-style: none; }
+  details.tips > summary::-webkit-details-marker { display: none; }
+  details.tips > summary::after { content: "Show"; float: right; font-weight: 400; color: var(--cobalt); }
+  details.tips[open] > summary::after { content: "Hide"; }
+  .tip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; padding: 0 18px 18px; }
+  .tip { background: var(--wash); border-radius: 12px; padding: 14px 16px; font-size: 15px; }
+  .tip b { display: block; margin-bottom: 2px; }
+
+  /* results */
+  #results section { margin-top: 36px; }
+  h2.sec { font: 700 24px var(--display); letter-spacing: -0.01em; margin: 0 0 14px; }
+  .sub { margin: -8px 0 14px; color: var(--muted); font-size: 15px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .tile { border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .tile .n { font: 700 30px/1.1 var(--display); letter-spacing: -0.02em; }
+  .tile .l { color: var(--muted); font-size: 14px; }
+  .file { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+  .notes p { margin: 8px 0; padding: 10px 14px; background: #fff6dd; border-left: 5px solid var(--marigold); border-radius: 0 10px 10px 0; font-size: 15px; }
+
+  ul.insights { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  ul.insights li { display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-items: start; border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .tag { font: 700 12px var(--body); letter-spacing: .05em; text-transform: uppercase; padding: 3px 0; border-radius: 6px; text-align: center; color: #fff; }
+  .tag.warn { background: var(--warn); } .tag.good { background: var(--good); } .tag.info { background: var(--info); }
+
+  .tablewrap { overflow-x: auto; border: 1.5px solid var(--line); border-radius: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { background: var(--wash); font-weight: 600; position: sticky; top: 0; }
+  tr:last-child td { border-bottom: 0; }
+  .badge { display: inline-block; font: 600 12px var(--body); padding: 2px 9px; border-radius: 99px; background: var(--wash); color: var(--cobalt-dark); }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* explorer */
+  .card { border: 1.5px solid var(--line); border-radius: 16px; padding: 18px; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .tab { border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); padding: 8px 16px; border-radius: 99px; font: 600 15px var(--body); cursor: pointer; }
+  .tab[aria-selected="true"] { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
+  .controls { display: flex; gap: 14px; flex-wrap: wrap; align-items: end; margin-bottom: 14px; }
+  .controls label { display: grid; gap: 4px; font-size: 14px; color: var(--muted); }
+  select { font: 16px var(--body); padding: 9px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); max-width: 100%; }
+  .chartbox { position: relative; height: 340px; }
+  .empty { color: var(--muted); padding: 30px 0; text-align: center; }
+
+  .heat td, .heat th { text-align: center; padding: 8px 10px; font-variant-numeric: tabular-nums; }
+  .heat th.rowh { text-align: left; background: var(--paper); position: static; }
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin-top: 10px; }
+  .legend i { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; }
+
+  /* built with */
+  .stack { margin: 56px 0 0; padding-top: 22px; border-top: 1px solid var(--line); }
+  .stack h2 { margin: 0; font: 600 14px var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .stack-hint { margin: 6px 0 14px; font-size: 14px; color: var(--muted); }
+  .tech-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .tech { display: flex; align-items: center; gap: 10px; padding: 8px 16px 8px 10px; text-align: left; cursor: pointer; background: var(--paper); color: var(--ink); border: 1.5px solid var(--line); border-radius: 14px; font: inherit; }
+  .tech:hover { border-color: var(--cobalt); }
+  .tech[aria-expanded="true"] { background: var(--wash); border-color: var(--cobalt); box-shadow: inset 0 -3px 0 var(--marigold); }
+  .tech-name { display: block; font-size: 15px; font-weight: 600; line-height: 1.2; }
+  .tech-role { display: block; font-size: 13px; line-height: 1.2; color: var(--muted); }
+  .ico { width: 28px; height: 28px; flex: none; }
+  .tech-panel { margin: 14px 0 0; padding: 18px 20px; background: var(--wash); border-left: 6px solid var(--marigold); border-radius: 0 14px 14px 0; }
+  .tp-head { display: flex; align-items: center; gap: 12px; }
+  .tp-head h3 { margin: 0; font: 700 22px/1.2 var(--display); }
+  .tp-head .ico { width: 40px; height: 40px; }
+  .tech-panel p { margin: 10px 0 0; max-width: 66ch; font-size: 16px; }
+  .tech-panel .link { display: inline-block; margin-top: 12px; }
+  .stack-note { margin: 16px 0 0; font-size: 14px; color: var(--muted); max-width: 66ch; }
+
+  @media (max-width: 560px) { ul.insights li { grid-template-columns: 1fr; } .tag { justify-self: start; padding: 3px 10px; } .chartbox { height: 280px; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-python" viewBox="0 0 24 24"><path fill="#3776AB" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></symbol>
+  <symbol id="i-fastapi" viewBox="0 0 24 24"><path fill="#009688" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></symbol>
+  <symbol id="i-uvicorn" viewBox="0 0 24 24"><g fill="none" stroke="#161a3d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6.5" rx="2"/><rect x="3" y="13.5" width="18" height="6.5" rx="2"/></g><circle cx="7.2" cy="7.25" r="1.1" fill="#161a3d"/><circle cx="7.2" cy="16.75" r="1.1" fill="#161a3d"/></symbol>
+  <symbol id="i-pandas" viewBox="0 0 24 24"><path fill="#150458" d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z"/></symbol>
+  <symbol id="i-numpy" viewBox="0 0 24 24"><path fill="#013243" d="M10.315 4.876L6.3048 2.8517l-4.401 2.1965 4.1186 2.0683zm1.8381.9277l4.2045 2.1223-4.3622 2.1906-4.125-2.0718zm5.6153-2.9213l4.3193 2.1658-3.863 1.9402-4.2131-2.1252zm-1.859-.9329L12.021 0 8.1742 1.9193l4.0068 2.0208zm-3.0401 16.7443V24l4.7107-2.3507-.0053-5.3085zm4.7037-4.2057l-.0052-5.2528-4.6985 2.3356v5.2546zm5.6553-.9845v5.327l-4.0178 2.0052-.0029-5.3028zm0-1.8626V6.4214l-4.0253 2.001.0034 5.2633zM11.2062 11.571L8.0333 9.9756v6.895s-3.8804-8.2564-4.2399-8.998c-.0463-.0957-.2371-.2007-.2858-.2262C2.8118 7.2812.773 6.2485.773 6.2485V18.43l2.8204 1.5076v-6.3674s3.8392 7.3775 3.878 7.458c.0389.0807.4245.8582.8362 1.1314.5485.363 2.8992 1.7766 2.8992 1.7766z"/></symbol>
+  <symbol id="i-chartjs" viewBox="0 0 24 24"><path fill="#FF6384" d="M12 0L1.605 6v12L12 24l10.395-6V6zm0 1.41l9.172 5.295v10.59L12 22.59l-9.172-5.295V6.705zM5.902 8.334c-1.306 0-1.983.956-2.574 2.41v6.262L12 22.014l8.672-5.008v-5.971c-.447-.264-.894-.412-1.336-.412-4.275 0-3.97 4.885-6.717 5.8-2.748.917-3.511-8.089-6.717-8.089zm12.364.457c-2.9 0-2.137 4.732-5.342 4.732-1.63 0-2.52-1.317-3.477-1.981.148.326.3.655.442.98.467 1.068.922 2.09 1.379 2.734.228.322.455.541.644.644a.595.595 0 0 0 .549.05c.558-.187.968-.571 1.36-1.112.39-.541.74-1.228 1.154-1.916.413-.688.894-1.385 1.59-1.918.695-.534 1.607-.881 2.77-.881.465 0 .908.136 1.337.352v-.121c-.633-.849-1.348-1.563-2.406-1.563zm-6.68.152c-.868 0-1.491.82-2.076 2.06.094.055.192.106.277.167 1.06.761 1.798 1.853 3.137 1.853.678 0 1.067-.218 1.418-.585-.722-1.546-1.432-3.492-2.756-3.495Z"/></symbol>
+  <symbol id="i-html5" viewBox="0 0 24 24"><path fill="#E34F26" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></symbol>
+  <symbol id="i-css" viewBox="0 0 24 24"><path fill="#663399" d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63"/></symbol>
+  <symbol id="i-javascript" viewBox="0 0 24 24"><path fill="#F7DF1E" d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></symbol>
+</svg>
+<div class="hero"><div class="hero-in">
+  <p class="eyebrow">ADMEC Data Lab</p>
+  <h1>CSV Auto-Analyzer</h1>
+  <p class="lede">Drop in a CSV or Excel file and get charts, statistics and plain-language insights in seconds. No sign-up, and your file is never stored.</p>
+</div></div>
+
+<main>
+  <div class="drop" id="drop">
+    <h2>Drop your file here</h2>
+    <p>CSV or Excel (.xlsx), up to 5 MB, with a header row.</p>
+    <div class="actions">
+      <label class="btn" for="file" id="pick" tabindex="0">Choose a file</label>
+      <button class="btn ghost" id="sample" type="button">Try a sample dataset</button>
+    </div>
+    <input type="file" id="file" accept=".csv,.tsv,.txt,.xlsx,.xlsm" hidden>
+    <p class="privacy"><span aria-hidden="true">🔒</span> Your file is analysed in memory and is never saved. <a href="/api/sample.csv">Download the sample CSV</a></p>
+    <div class="err" id="err" role="alert" hidden></div>
+  </div>
+
+  <details class="tips" id="tips" open>
+    <summary>Tips for best results</summary>
+    <div class="tip-grid">
+      <div class="tip"><b>Put headers in row 1</b>Each column needs a name. One table per file works best.</div>
+      <div class="tip"><b>Keep dates in one column</b>Dates such as 25-11-2025 or 2025-11-25 unlock the trend charts.</div>
+      <div class="tip"><b>Mixed formats are fine</b>Values like ₹1,200 or 12% are read as numbers automatically.</div>
+      <div class="tip"><b>Remove personal data first</b>Delete names, phone numbers and emails you do not need in the analysis.</div>
+      <div class="tip"><b>Start with the red and green tags</b>They point to problems (duplicates, outliers, gaps) and to strong patterns.</div>
+      <div class="tip"><b>Links are not causes</b>When two columns move together, that is a clue to investigate, not proof.</div>
+    </div>
+  </details>
+
+  <div id="loading" class="empty" hidden role="status">Analysing your data…</div>
+
+  <div id="results" hidden>
+    <section>
+      <h2 class="sec">Overview</h2>
+      <p class="file" id="fileinfo"></p>
+      <div class="notes" id="notes"></div>
+      <div class="tiles" id="tiles"></div>
+    </section>
+    <section>
+      <h2 class="sec">Key insights</h2>
+      <ul class="insights" id="insights"></ul>
+    </section>
+    <section>
+      <h2 class="sec">Explore your data</h2>
+      <div class="card">
+        <div class="tabs" role="tablist" id="modes"></div>
+        <div class="controls" id="controls"></div>
+        <div class="chartbox"><canvas id="chart" role="img" aria-label="Chart of the selected data"></canvas></div>
+        <p class="empty" id="chartempty" hidden></p>
+      </div>
+    </section>
+    <section>
+      <h2 class="sec">How the columns relate</h2>
+      <p class="sub">Rank correlation between numeric columns, from −1 to +1. Closer to ±1 means a stronger link.</p>
+      <div class="tablewrap"><table class="heat" id="heat"></table></div>
+      <div class="legend"><span><i style="background:rgba(42,59,217,.75)"></i>moves together</span><span><i style="background:rgba(214,96,0,.75)"></i>moves in opposite directions</span><span><i style="background:#fff;border:1px solid var(--line)"></i>little or no link</span></div>
+      <p class="empty" id="heatempty" hidden>At least two numeric columns are needed to compare relationships.</p>
+    </section>
+    <section>
+      <h2 class="sec">Column details</h2>
+      <div class="tablewrap"><table id="cols"></table></div>
+    </section>
+    <section>
+      <h2 class="sec">Data preview</h2>
+      <p class="sub">The first 8 rows, as read from your file.</p>
+      <div class="tablewrap"><table id="preview"></table></div>
+    </section>
+  </div>
+
+  <footer class="stack" aria-labelledby="stack-title">
+    <h2 id="stack-title">Built with</h2>
+    <p class="stack-hint">Select a tool to see what it does in this project.</p>
+    <ul class="tech-row" id="stack">
+      <li><button type="button" class="tech" data-id="python" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-python"/></svg><span><span class="tech-name">Python</span><span class="tech-role">language</span></span></button></li>
+      <li><button type="button" class="tech" data-id="fastapi" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fastapi"/></svg><span><span class="tech-name">FastAPI</span><span class="tech-role">web API</span></span></button></li>
+      <li><button type="button" class="tech" data-id="uvicorn" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-uvicorn"/></svg><span><span class="tech-name">Uvicorn</span><span class="tech-role">server</span></span></button></li>
+      <li><button type="button" class="tech" data-id="pandas" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pandas"/></svg><span><span class="tech-name">pandas</span><span class="tech-role">analysis</span></span></button></li>
+      <li><button type="button" class="tech" data-id="numpy" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-numpy"/></svg><span><span class="tech-name">NumPy</span><span class="tech-role">statistics</span></span></button></li>
+      <li><button type="button" class="tech" data-id="chartjs" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-chartjs"/></svg><span><span class="tech-name">Chart.js</span><span class="tech-role">charts</span></span></button></li>
+      <li><button type="button" class="tech" data-id="html5" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-html5"/></svg><span><span class="tech-name">HTML5</span><span class="tech-role">this page</span></span></button></li>
+      <li><button type="button" class="tech" data-id="css" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-css"/></svg><span><span class="tech-name">CSS</span><span class="tech-role">styling</span></span></button></li>
+      <li><button type="button" class="tech" data-id="javascript" aria-expanded="false" aria-controls="tech-panel"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-javascript"/></svg><span><span class="tech-name">JavaScript</span><span class="tech-role">interaction</span></span></button></li>
+    </ul>
+    <div id="tech-panel" class="tech-panel" role="region" aria-live="polite" aria-label="About the selected tool" hidden></div>
+    <p class="stack-note">Analysis runs on the server with pandas on an ordinary CPU. Uploaded files are held in memory only while they are analysed.</p>
+  </footer>
+</main>
+
+<script src="/static/vendor/chart.umd.js"></script>
+<script>
+const $ = (s) => document.querySelector(s);
+const API = new URLSearchParams(location.search).get("api") || "";
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "text") e.textContent = v; else if (k === "class") e.className = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v);
+  }
+  e.append(...kids.flat(Infinity).filter((x) => x !== null && x !== undefined));
+  return e;
+}
+const fmt = (x) => x === null || x === undefined ? "–" : Math.abs(x) >= 1000 ? Math.round(x).toLocaleString("en-IN") : Number(x.toPrecision(4)).toLocaleString("en-IN");
+const COBALT = "#2a3bd9", MARIGOLD = "#ffb81f", GRID = "#dfe3f3", INK = "#161a3d";
+let DATA = null, chart = null, mode = "dist";
+
+/* ---------- loading ---------- */
+function showError(msg) { const e = $("#err"); e.textContent = msg; e.hidden = !msg; }
+async function run(request) {
+  showError(""); $("#results").hidden = true; $("#loading").hidden = false;
+  $("#sample").disabled = true;
+  try {
+    const res = await request();
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.detail || "Something went wrong. Please try another file.");
+    render(data);
+  } catch (e) { showError(e.message || "Could not reach the server."); }
+  $("#loading").hidden = true; $("#sample").disabled = false;
+}
+const analyseFile = (f) => {
+  if (f.size > 5 * 1024 * 1024) return showError("That file is larger than 5 MB.");
+  const fd = new FormData(); fd.append("file", f);
+  run(() => fetch(API + "/api/analyze", { method: "POST", body: fd }));
+};
+$("#file").addEventListener("change", (e) => { if (e.target.files[0]) analyseFile(e.target.files[0]); e.target.value = ""; });
+$("#pick").addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); $("#file").click(); } });
+$("#sample").addEventListener("click", () => run(() => fetch(API + "/api/sample")));
+const drop = $("#drop");
+["dragenter", "dragover"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", (e) => { const f = e.dataTransfer.files[0]; if (f) analyseFile(f); });
+
+/* ---------- rendering ---------- */
+function render(d) {
+  DATA = d;
+  $("#tips").open = false;
+  const o = d.overview;
+  $("#fileinfo").textContent = d.filename;
+  $("#notes").replaceChildren(...d.notes.map((n) => el("p", { text: n })));
+  $("#tiles").replaceChildren(
+    ...[[o.rows.toLocaleString("en-IN"), "rows"], [o.cols, "columns"], [o.missing_pct + "%", "cells missing"], [o.duplicates.toLocaleString("en-IN"), "duplicate rows"]]
+      .map(([n, l]) => el("div", { class: "tile" }, el("div", { class: "n", text: String(n) }), el("div", { class: "l", text: l }))));
+
+  const label = { warn: "Check", good: "Pattern", info: "Note" };
+  $("#insights").replaceChildren(...(d.insights.length ? d.insights : [{ level: "info", text: "No notable issues found." }])
+    .map((i) => el("li", {}, el("span", { class: "tag " + i.level, text: label[i.level] }), el("span", { text: i.text }))));
+
+  buildModes(); setMode(firstMode());
+  renderHeat(d.correlation);
+  renderColumns(d.columns);
+  $("#preview").replaceChildren(
+    el("thead", {}, el("tr", {}, d.preview.cols.map((c) => el("th", { text: c })))),
+    el("tbody", {}, d.preview.rows.map((r) => el("tr", {}, r.map((v) => el("td", { text: v }))))));
+  $("#results").hidden = false;
+  $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function renderColumns(cols) {
+  const detail = (c) => {
+    const s = c.stats; if (!s) return "";
+    if (c.kind === "numeric") return `min ${fmt(s.min)} · median ${fmt(s.median)} · mean ${fmt(s.mean)} · max ${fmt(s.max)}`;
+    if (c.kind === "category" || c.kind === "boolean") return s.top.slice(0, 3).map((t) => `${t.label} (${t.count})`).join(", ");
+    if (c.kind === "datetime") return `${s.min} → ${s.max}`;
+    if (c.kind === "text") return `average length ${s.avg_len} characters`;
+    return "";
+  };
+  $("#cols").replaceChildren(
+    el("thead", {}, el("tr", {}, ["Column", "Type", "Missing", "Unique", "Summary"].map((h) => el("th", { text: h })))),
+    el("tbody", {}, cols.map((c) => el("tr", {},
+      el("td", { text: c.name }), el("td", {}, el("span", { class: "badge", text: c.kind })),
+      el("td", { class: "num", text: c.missing ? `${c.missing} (${c.missing_pct}%)` : "0" }),
+      el("td", { class: "num", text: c.unique.toLocaleString("en-IN") }), el("td", { text: detail(c) })))));
+}
+
+function renderHeat(c) {
+  const t = $("#heat"), ok = c.cols.length >= 2;
+  $("#heatempty").hidden = ok; t.parentElement.hidden = !ok; if (!ok) return;
+  const cell = (v) => {
+    const a = Math.min(Math.abs(v), 1) * 0.8, bg = v >= 0 ? `rgba(42,59,217,${a})` : `rgba(214,96,0,${a})`;
+    return el("td", { style: `background:${bg};color:${a > 0.45 ? "#fff" : INK}`, text: v === null ? "–" : v.toFixed(2) });
+  };
+  t.replaceChildren(el("thead", {}, el("tr", {}, el("th"), c.cols.map((n) => el("th", { text: n })))),
+    el("tbody", {}, c.cols.map((r, i) => el("tr", {}, el("th", { class: "rowh", text: r }), c.matrix[i].map(cell)))));
+}
+
+/* ---------- explorer ---------- */
+const MODES = [["dist", "Distribution"], ["group", "Compare groups"], ["trend", "Trend over time"], ["rel", "Relationship"]];
+const numCols = () => DATA.columns.filter((c) => c.kind === "numeric");
+const distCols = () => DATA.columns.filter((c) => ["numeric", "category", "boolean", "datetime"].includes(c.kind));
+function available(m) {
+  return { dist: distCols().length > 0, group: DATA.pivots.length > 0, trend: DATA.trends.length > 0, rel: DATA.scatter.cols.length >= 2 }[m];
+}
+const firstMode = () => (MODES.find(([m]) => available(m)) || ["dist"])[0];
+function buildModes() {
+  $("#modes").replaceChildren(...MODES.map(([m, name]) => el("button", { class: "tab", role: "tab", type: "button", "data-m": m, onclick: () => setMode(m), text: name })));
+}
+function setMode(m) {
+  mode = m;
+  document.querySelectorAll("#modes .tab").forEach((b) => b.setAttribute("aria-selected", b.dataset.m === m));
+  const box = $("#controls"); box.replaceChildren();
+  const sel = (id, label, opts, val) => {
+    const s = el("select", { id }, opts.map((o) => el("option", { value: o, text: o }))); if (val) s.value = val; s.addEventListener("change", draw);
+    box.append(el("label", {}, label, s)); return s;
+  };
+  const agg = () => { box.append(el("label", {}, "Measure", el("select", { id: "agg" }, el("option", { value: "sum", text: "Total" }), el("option", { value: "mean", text: "Average" })))); $("#agg").addEventListener("change", draw); };
+  if (m === "dist") sel("c1", "Column", distCols().map((c) => c.name));
+  if (m === "group") {
+    sel("c1", "Group by", [...new Set(DATA.pivots.map((p) => p.cat))]); sel("c2", "Value", [...new Set(DATA.pivots.map((p) => p.num))]); agg();
+  }
+  if (m === "trend") { sel("c2", "Value", [...new Set(DATA.trends.map((p) => p.num))]); agg(); }
+  if (m === "rel") { const cs = DATA.scatter.cols; sel("c1", "X axis", cs, cs[0]); sel("c2", "Y axis", cs, cs[1]); }
+  draw();
+}
+
+function baseOpts(xTitle, yTitle) {
+  return { responsive: true, maintainAspectRatio: false, animation: { duration: 350 },
+    plugins: { legend: { display: false } },
+    scales: { x: { title: { display: !!xTitle, text: xTitle }, grid: { display: false }, ticks: { color: INK, maxRotation: 45, autoSkip: true } },
+              y: { title: { display: !!yTitle, text: yTitle }, grid: { color: GRID }, ticks: { color: INK }, beginAtZero: true } } };
+}
+function draw() {
+  if (chart) { chart.destroy(); chart = null; }
+  const empty = $("#chartempty"), canvas = $("#chart");
+  const none = (msg) => { empty.textContent = msg; empty.hidden = false; canvas.parentElement.hidden = true; };
+  empty.hidden = true; canvas.parentElement.hidden = false;
+  if (!available(mode)) {
+    return none({ group: "Group comparisons need a category column and a numeric column.", trend: "Trends need a date column and a numeric column.", rel: "Relationships need at least two numeric columns.", dist: "No columns to show." }[mode]);
+  }
+  const v = (id) => ($("#" + id) || {}).value, ctx = canvas.getContext("2d");
+  if (mode === "dist") {
+    const col = DATA.columns.find((c) => c.name === v("c1")), s = col.stats;
+    if (col.kind === "numeric") {
+      const e = s.hist.edges, labels = s.hist.counts.map((_, i) => `${fmt(e[i])}–${fmt(e[i + 1])}`);
+      chart = new Chart(ctx, { type: "bar", data: { labels, datasets: [{ data: s.hist.counts, backgroundColor: COBALT, borderRadius: 3, categoryPercentage: 1, barPercentage: 0.96 }] }, options: baseOpts(col.name, "Rows") });
+    } else if (col.kind === "datetime") {
+      chart = new Chart(ctx, { type: "bar", data: { labels: s.series.labels, datasets: [{ data: s.series.counts, backgroundColor: COBALT, borderRadius: 3 }] }, options: baseOpts(s.freq === "M" ? "Month" : "Day", "Rows") });
+    } else {
+      chart = new Chart(ctx, { type: "bar", data: { labels: s.top.map((t) => t.label), datasets: [{ data: s.top.map((t) => t.count), backgroundColor: COBALT, borderRadius: 3 }] }, options: baseOpts(col.name, "Rows") });
+    }
+  } else if (mode === "group") {
+    const p = DATA.pivots.find((x) => x.cat === v("c1") && x.num === v("c2")), a = v("agg");
+    chart = new Chart(ctx, { type: "bar", data: { labels: p.labels, datasets: [{ data: p[a], backgroundColor: COBALT, borderRadius: 3 }] }, options: { ...baseOpts(p.cat, (a === "sum" ? "Total " : "Average ") + p.num), indexAxis: p.labels.length > 8 ? "y" : "x" } });
+    if (p.labels.length > 8) { chart.options.scales = { x: { grid: { color: GRID }, beginAtZero: true, title: { display: true, text: (a === "sum" ? "Total " : "Average ") + p.num } }, y: { grid: { display: false }, ticks: { color: INK } } }; chart.update(); }
+  } else if (mode === "trend") {
+    const p = DATA.trends.find((x) => x.num === v("c2")), a = v("agg");
+    chart = new Chart(ctx, { type: "line", data: { labels: p.labels, datasets: [{ data: p[a], borderColor: COBALT, backgroundColor: "rgba(42,59,217,.12)", fill: true, tension: .25, pointRadius: p.labels.length > 40 ? 0 : 3, pointBackgroundColor: MARIGOLD, pointBorderColor: COBALT }] }, options: baseOpts(p.date, (a === "sum" ? "Total " : "Average ") + p.num) });
+  } else {
+    const cs = DATA.scatter.cols, xi = cs.indexOf(v("c1")), yi = cs.indexOf(v("c2"));
+    const pts = DATA.scatter.rows.filter((r) => r[xi] !== null && r[yi] !== null).map((r) => ({ x: r[xi], y: r[yi] }));
+    const o = baseOpts(cs[xi], cs[yi]); o.scales.x = { title: { display: true, text: cs[xi] }, grid: { color: GRID }, ticks: { color: INK } }; o.scales.y.beginAtZero = false;
+    chart = new Chart(ctx, { type: "scatter", data: { datasets: [{ data: pts, backgroundColor: "rgba(42,59,217,.45)", pointRadius: 4 }] }, options: o });
+  }
+  canvas.setAttribute("aria-label", `${MODES.find((m) => m[0] === mode)[1]} chart`);
+}
+
+/* ---------- Built with ---------- */
+const TECH = {
+  "python": {
+    "name": "Python",
+    "what": "A general-purpose programming language that is widely used for data analysis and AI.",
+    "job": "Runs the whole back end: it receives your file, runs the analysis and sends the results back.",
+    "url": "https://www.python.org",
+    "link": "python.org"
+  },
+  "fastapi": {
+    "name": "FastAPI",
+    "what": "A modern Python framework for building web APIs.",
+    "job": "Accepts the file you upload, checks its size and returns the analysis as JSON. It also serves this page.",
+    "url": "https://fastapi.tiangolo.com",
+    "link": "FastAPI docs"
+  },
+  "uvicorn": {
+    "name": "Uvicorn",
+    "what": "A fast server for Python web apps.",
+    "job": "Runs the FastAPI app and handles the connections coming from visitors' browsers.",
+    "url": "https://www.uvicorn.org",
+    "link": "Uvicorn docs"
+  },
+  "pandas": {
+    "name": "pandas",
+    "what": "Python's standard library for working with tables of data.",
+    "job": "Reads your CSV or Excel file (Excel through openpyxl), works out each column's type (number, date or category), cleans values such as ₹1,200 or 12%, then calculates the statistics, groups and trends. Everything stays in memory.",
+    "url": "https://pandas.pydata.org",
+    "link": "pandas docs"
+  },
+  "numpy": {
+    "name": "NumPy",
+    "what": "The core Python library for fast number crunching with arrays.",
+    "job": "Does the maths behind the histograms, quartiles and outlier checks. pandas is built on top of it.",
+    "url": "https://numpy.org",
+    "link": "NumPy docs"
+  },
+  "chartjs": {
+    "name": "Chart.js",
+    "what": "An open-source JavaScript library for drawing charts.",
+    "job": "Draws the bar, line and scatter charts in your browser. It is bundled with this page, so no outside service is contacted.",
+    "url": "https://www.chartjs.org",
+    "link": "Chart.js docs"
+  },
+  "html5": {
+    "name": "HTML5",
+    "what": "The language that describes the structure of a web page.",
+    "job": "Builds this page: the upload area, tables, tabs and this panel.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "link": "MDN: HTML"
+  },
+  "css": {
+    "name": "CSS",
+    "what": "The language that controls how a web page looks.",
+    "job": "Handles the layout, colours and fonts, the correlation heat map and the phone-friendly view.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "link": "MDN: CSS"
+  },
+  "javascript": {
+    "name": "JavaScript",
+    "what": "The programming language of the web browser.",
+    "job": "Handles the drag-and-drop upload, sends the file to the API and builds the charts and tables. Plain JavaScript, with no framework and no build step.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "link": "MDN: JavaScript"
+  }
+};
+const techPanel = $("#tech-panel"), techButtons = [...document.querySelectorAll("#stack .tech")];
+function showTech(id) {
+  const btn = techButtons.find((b) => b.dataset.id === id), wasOpen = btn.getAttribute("aria-expanded") === "true";
+  techButtons.forEach((b) => b.setAttribute("aria-expanded", "false"));
+  if (wasOpen) { techPanel.hidden = true; return; }
+  const t = TECH[id]; btn.setAttribute("aria-expanded", "true");
+  techPanel.replaceChildren(
+    el("div", { class: "tp-head" }, btn.querySelector("svg").cloneNode(true), el("h3", { text: t.name })),
+    el("p", {}, el("strong", { text: "What it is: " }), t.what),
+    el("p", {}, el("strong", { text: "Its job here: " }), t.job),
+    el("a", { class: "link", href: t.url, target: "_blank", rel: "noopener", text: `${t.link} ↗` }));
+  techPanel.hidden = false;
+}
+techButtons.forEach((b) => b.addEventListener("click", () => showTech(b.dataset.id)));
+showTech("pandas");
+</script>
+</body>
+</html>
